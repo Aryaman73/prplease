@@ -1,8 +1,8 @@
 {
-  "dataChangedAt": "2026-11-27T01:59:40.717Z",
+  "dataChangedAt": "2026-12-08T06:19:03.402Z",
   "generator": "scripts/sync.mjs",
   "history": {
-    "processingSnapshots": 136
+    "processingSnapshots": 137
   },
   "sources": {
     "admissions": {
@@ -14,8 +14,8 @@
       "url": "https://www.ircc.canada.ca/opendata-donneesouvertes/data/EN_ODP-PR-ProvImmCat.xlsx"
     },
     "draws": {
-      "hash": "417bcebea373fac5",
-      "records": 457,
+      "hash": "77ad5dc6c6d66dbb",
+      "records": 458,
       "url": "https://www.canada.ca/content/dam/ircc/documents/json/ee_rounds_123_en.json"
     },
     "processing": {
