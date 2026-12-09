@@ -890,9 +890,9 @@
             "raw": "About 100 people ahead of you"
           },
           "waitTime": {
-            "days": 30,
-            "known": true,
-            "raw": "About 1 month left"
+            "days": null,
+            "known": false,
+            "raw": "We need more time to process your application"
           }
         },
         "2022-03": {
@@ -1125,9 +1125,9 @@
         },
         "2023-10": {
           "peopleAhead": {
-            "count": 400,
+            "count": 300,
             "known": true,
-            "raw": "About 400 people ahead of you"
+            "raw": "About 300 people ahead of you"
           },
           "waitTime": {
             "days": null,
@@ -1209,9 +1209,9 @@
         },
         "2024-05": {
           "peopleAhead": {
-            "count": 700,
+            "count": 600,
             "known": true,
-            "raw": "About 700 people ahead of you"
+            "raw": "About 600 people ahead of you"
           },
           "waitTime": {
             "days": null,
@@ -1317,9 +1317,9 @@
         },
         "2025-02": {
           "peopleAhead": {
-            "count": 1800,
+            "count": 1700,
             "known": true,
-            "raw": "About 1,800 people ahead of you"
+            "raw": "About 1,700 people ahead of you"
           },
           "waitTime": {
             "days": null,
@@ -1365,9 +1365,9 @@
         },
         "2025-06": {
           "peopleAhead": {
-            "count": 2300,
+            "count": 2200,
             "known": true,
-            "raw": "About 2,300 people ahead of you"
+            "raw": "About 2,200 people ahead of you"
           },
           "waitTime": {
             "days": null,
@@ -1377,1585 +1377,9 @@
         },
         "2025-07": {
           "peopleAhead": {
-            "count": 2500,
+            "count": 2400,
             "known": true,
-            "raw": "About 2,500 people ahead of you"
-          },
-          "waitTime": {
-            "days": null,
-            "known": false,
-            "raw": "We need more time to process your application"
-          }
-        },
-        "2025-08": {
-          "peopleAhead": {
-            "count": 2800,
-            "known": true,
-            "raw": "About 2,800 people ahead of you"
-          },
-          "waitTime": {
-            "days": null,
-            "known": false,
-            "raw": "We need more time to process your application"
-          }
-        },
-        "2025-09": {
-          "peopleAhead": {
-            "count": 3100,
-            "known": true,
-            "raw": "About 3,100 people ahead of you"
-          },
-          "waitTime": {
-            "days": null,
-            "known": false,
-            "raw": "We need more time to process your application"
-          }
-        },
-        "2025-10": {
-          "peopleAhead": {
-            "count": 3500,
-            "known": true,
-            "raw": "About 3,500 people ahead of you"
-          },
-          "waitTime": {
-            "days": null,
-            "known": false,
-            "raw": "We need more time to process your application"
-          }
-        },
-        "2025-11": {
-          "peopleAhead": {
-            "count": 3900,
-            "known": true,
-            "raw": "About 3,900 people ahead of you"
-          },
-          "waitTime": {
-            "days": null,
-            "known": false,
-            "raw": "We need more time to process your application"
-          }
-        },
-        "2025-12": {
-          "peopleAhead": {
-            "count": 4500,
-            "known": true,
-            "raw": "About 4,500 people ahead of you"
-          },
-          "waitTime": {
-            "days": null,
-            "known": false,
-            "raw": "We need more time to process your application"
-          }
-        },
-        "2026-01": {
-          "peopleAhead": {
-            "count": 5600,
-            "known": true,
-            "raw": "About 5,600 people ahead of you"
-          },
-          "waitTime": {
-            "days": 30,
-            "known": true,
-            "raw": "About 1 month left"
-          }
-        },
-        "2026-02": {
-          "peopleAhead": {
-            "count": 7100,
-            "known": true,
-            "raw": "About 7,100 people ahead of you"
-          },
-          "waitTime": {
-            "days": 30,
-            "known": true,
-            "raw": "About 1 month left"
-          }
-        },
-        "2026-03": {
-          "peopleAhead": {
-            "count": 9700,
-            "known": true,
-            "raw": "About 9,700 people ahead of you"
-          },
-          "waitTime": {
-            "days": 30,
-            "known": true,
-            "raw": "About 1 month left"
-          }
-        },
-        "2026-04": {
-          "peopleAhead": {
-            "count": 13800,
-            "known": true,
-            "raw": "About 13,800 people ahead of you"
-          },
-          "waitTime": {
-            "days": 30,
-            "known": true,
-            "raw": "About 1 month left"
-          }
-        },
-        "2026-05": {
-          "peopleAhead": {
-            "count": 18500,
-            "known": true,
-            "raw": "About 18,500 people ahead of you"
-          },
-          "waitTime": {
-            "days": 30,
-            "known": true,
-            "raw": "About 1 month left"
-          }
-        },
-        "2026-06": {
-          "peopleAhead": {
-            "count": 21600,
-            "known": true,
-            "raw": "About 21,600 people ahead of you"
-          },
-          "waitTime": {
-            "days": 30,
-            "known": true,
-            "raw": "About 1 month left"
-          }
-        },
-        "2026-07": {
-          "peopleAhead": {
-            "count": 25500,
-            "known": true,
-            "raw": "About 25,500 people ahead of you"
-          },
-          "waitTime": {
-            "days": 61,
-            "known": true,
-            "raw": "2 months left"
-          }
-        },
-        "2026-08": {
-          "peopleAhead": {
-            "count": 31500,
-            "known": true,
-            "raw": "About 31,500 people ahead of you"
-          },
-          "waitTime": {
-            "days": 61,
-            "known": true,
-            "raw": "2 months left"
-          }
-        },
-        "2026-09": {
-          "peopleAhead": {
-            "count": 39100,
-            "known": true,
-            "raw": "About 39,100 people ahead of you"
-          },
-          "waitTime": {
-            "days": 91,
-            "known": true,
-            "raw": "3 months left"
-          }
-        },
-        "2026-10": {
-          "peopleAhead": {
-            "count": 48200,
-            "known": true,
-            "raw": "About 48,200 people ahead of you"
-          },
-          "waitTime": {
-            "days": 122,
-            "known": true,
-            "raw": "4 months left"
-          }
-        }
-      },
-      "current": {
-        "days": 183,
-        "known": true,
-        "raw": "6 months"
-      },
-      "key": "cec",
-      "label": "Canadian Experience Class",
-      "totalWaiting": {
-        "count": 48200,
-        "known": true,
-        "raw": "About 48,200 people waiting"
-      }
-    },
-    {
-      "byAorMonth": {
-        "2016-01": {
-          "peopleAhead": {
-            "count": 200,
-            "known": true,
-            "raw": "About 200 people ahead of you"
-          },
-          "waitTime": {
-            "days": null,
-            "known": false,
-            "raw": "We need more time to process your application"
-          }
-        },
-        "2016-02": {
-          "peopleAhead": {
-            "count": 200,
-            "known": true,
-            "raw": "About 200 people ahead of you"
-          },
-          "waitTime": {
-            "days": null,
-            "known": false,
-            "raw": "We need more time to process your application"
-          }
-        },
-        "2016-03": {
-          "peopleAhead": {
-            "count": 200,
-            "known": true,
-            "raw": "About 200 people ahead of you"
-          },
-          "waitTime": {
-            "days": null,
-            "known": false,
-            "raw": "We need more time to process your application"
-          }
-        },
-        "2016-04": {
-          "peopleAhead": {
-            "count": 200,
-            "known": true,
-            "raw": "About 200 people ahead of you"
-          },
-          "waitTime": {
-            "days": null,
-            "known": false,
-            "raw": "We need more time to process your application"
-          }
-        },
-        "2016-05": {
-          "peopleAhead": {
-            "count": 200,
-            "known": true,
-            "raw": "About 200 people ahead of you"
-          },
-          "waitTime": {
-            "days": null,
-            "known": false,
-            "raw": "We need more time to process your application"
-          }
-        },
-        "2016-06": {
-          "peopleAhead": {
-            "count": 200,
-            "known": true,
-            "raw": "About 200 people ahead of you"
-          },
-          "waitTime": {
-            "days": null,
-            "known": false,
-            "raw": "We need more time to process your application"
-          }
-        },
-        "2016-07": {
-          "peopleAhead": {
-            "count": 200,
-            "known": true,
-            "raw": "About 200 people ahead of you"
-          },
-          "waitTime": {
-            "days": null,
-            "known": false,
-            "raw": "We need more time to process your application"
-          }
-        },
-        "2016-08": {
-          "peopleAhead": {
-            "count": 200,
-            "known": true,
-            "raw": "About 200 people ahead of you"
-          },
-          "waitTime": {
-            "days": null,
-            "known": false,
-            "raw": "We need more time to process your application"
-          }
-        },
-        "2016-09": {
-          "peopleAhead": {
-            "count": 200,
-            "known": true,
-            "raw": "About 200 people ahead of you"
-          },
-          "waitTime": {
-            "days": null,
-            "known": false,
-            "raw": "We need more time to process your application"
-          }
-        },
-        "2016-10": {
-          "peopleAhead": {
-            "count": 200,
-            "known": true,
-            "raw": "About 200 people ahead of you"
-          },
-          "waitTime": {
-            "days": null,
-            "known": false,
-            "raw": "We need more time to process your application"
-          }
-        },
-        "2016-11": {
-          "peopleAhead": {
-            "count": 200,
-            "known": true,
-            "raw": "About 200 people ahead of you"
-          },
-          "waitTime": {
-            "days": null,
-            "known": false,
-            "raw": "We need more time to process your application"
-          }
-        },
-        "2016-12": {
-          "peopleAhead": {
-            "count": 200,
-            "known": true,
-            "raw": "About 200 people ahead of you"
-          },
-          "waitTime": {
-            "days": null,
-            "known": false,
-            "raw": "We need more time to process your application"
-          }
-        },
-        "2017-01": {
-          "peopleAhead": {
-            "count": 200,
-            "known": true,
-            "raw": "About 200 people ahead of you"
-          },
-          "waitTime": {
-            "days": null,
-            "known": false,
-            "raw": "We need more time to process your application"
-          }
-        },
-        "2017-02": {
-          "peopleAhead": {
-            "count": 200,
-            "known": true,
-            "raw": "About 200 people ahead of you"
-          },
-          "waitTime": {
-            "days": null,
-            "known": false,
-            "raw": "We need more time to process your application"
-          }
-        },
-        "2017-03": {
-          "peopleAhead": {
-            "count": 200,
-            "known": true,
-            "raw": "About 200 people ahead of you"
-          },
-          "waitTime": {
-            "days": null,
-            "known": false,
-            "raw": "We need more time to process your application"
-          }
-        },
-        "2017-04": {
-          "peopleAhead": {
-            "count": 200,
-            "known": true,
-            "raw": "About 200 people ahead of you"
-          },
-          "waitTime": {
-            "days": null,
-            "known": false,
-            "raw": "We need more time to process your application"
-          }
-        },
-        "2017-05": {
-          "peopleAhead": {
-            "count": 200,
-            "known": true,
-            "raw": "About 200 people ahead of you"
-          },
-          "waitTime": {
-            "days": null,
-            "known": false,
-            "raw": "We need more time to process your application"
-          }
-        },
-        "2017-06": {
-          "peopleAhead": {
-            "count": 200,
-            "known": true,
-            "raw": "About 200 people ahead of you"
-          },
-          "waitTime": {
-            "days": null,
-            "known": false,
-            "raw": "We need more time to process your application"
-          }
-        },
-        "2017-07": {
-          "peopleAhead": {
-            "count": 200,
-            "known": true,
-            "raw": "About 200 people ahead of you"
-          },
-          "waitTime": {
-            "days": null,
-            "known": false,
-            "raw": "We need more time to process your application"
-          }
-        },
-        "2017-08": {
-          "peopleAhead": {
-            "count": 200,
-            "known": true,
-            "raw": "About 200 people ahead of you"
-          },
-          "waitTime": {
-            "days": null,
-            "known": false,
-            "raw": "We need more time to process your application"
-          }
-        },
-        "2017-09": {
-          "peopleAhead": {
-            "count": 200,
-            "known": true,
-            "raw": "About 200 people ahead of you"
-          },
-          "waitTime": {
-            "days": null,
-            "known": false,
-            "raw": "We need more time to process your application"
-          }
-        },
-        "2017-10": {
-          "peopleAhead": {
-            "count": 200,
-            "known": true,
-            "raw": "About 200 people ahead of you"
-          },
-          "waitTime": {
-            "days": null,
-            "known": false,
-            "raw": "We need more time to process your application"
-          }
-        },
-        "2017-11": {
-          "peopleAhead": {
-            "count": 200,
-            "known": true,
-            "raw": "About 200 people ahead of you"
-          },
-          "waitTime": {
-            "days": null,
-            "known": false,
-            "raw": "We need more time to process your application"
-          }
-        },
-        "2017-12": {
-          "peopleAhead": {
-            "count": 200,
-            "known": true,
-            "raw": "About 200 people ahead of you"
-          },
-          "waitTime": {
-            "days": null,
-            "known": false,
-            "raw": "We need more time to process your application"
-          }
-        },
-        "2018-01": {
-          "peopleAhead": {
-            "count": 200,
-            "known": true,
-            "raw": "About 200 people ahead of you"
-          },
-          "waitTime": {
-            "days": null,
-            "known": false,
-            "raw": "We need more time to process your application"
-          }
-        },
-        "2018-02": {
-          "peopleAhead": {
-            "count": 200,
-            "known": true,
-            "raw": "About 200 people ahead of you"
-          },
-          "waitTime": {
-            "days": null,
-            "known": false,
-            "raw": "We need more time to process your application"
-          }
-        },
-        "2018-03": {
-          "peopleAhead": {
-            "count": 200,
-            "known": true,
-            "raw": "About 200 people ahead of you"
-          },
-          "waitTime": {
-            "days": null,
-            "known": false,
-            "raw": "We need more time to process your application"
-          }
-        },
-        "2018-04": {
-          "peopleAhead": {
-            "count": 200,
-            "known": true,
-            "raw": "About 200 people ahead of you"
-          },
-          "waitTime": {
-            "days": null,
-            "known": false,
-            "raw": "We need more time to process your application"
-          }
-        },
-        "2018-05": {
-          "peopleAhead": {
-            "count": 200,
-            "known": true,
-            "raw": "About 200 people ahead of you"
-          },
-          "waitTime": {
-            "days": null,
-            "known": false,
-            "raw": "We need more time to process your application"
-          }
-        },
-        "2018-06": {
-          "peopleAhead": {
-            "count": 200,
-            "known": true,
-            "raw": "About 200 people ahead of you"
-          },
-          "waitTime": {
-            "days": null,
-            "known": false,
-            "raw": "We need more time to process your application"
-          }
-        },
-        "2018-07": {
-          "peopleAhead": {
-            "count": 200,
-            "known": true,
-            "raw": "About 200 people ahead of you"
-          },
-          "waitTime": {
-            "days": null,
-            "known": false,
-            "raw": "We need more time to process your application"
-          }
-        },
-        "2018-08": {
-          "peopleAhead": {
-            "count": 200,
-            "known": true,
-            "raw": "About 200 people ahead of you"
-          },
-          "waitTime": {
-            "days": null,
-            "known": false,
-            "raw": "We need more time to process your application"
-          }
-        },
-        "2018-09": {
-          "peopleAhead": {
-            "count": 200,
-            "known": true,
-            "raw": "About 200 people ahead of you"
-          },
-          "waitTime": {
-            "days": null,
-            "known": false,
-            "raw": "We need more time to process your application"
-          }
-        },
-        "2018-10": {
-          "peopleAhead": {
-            "count": 200,
-            "known": true,
-            "raw": "About 200 people ahead of you"
-          },
-          "waitTime": {
-            "days": null,
-            "known": false,
-            "raw": "We need more time to process your application"
-          }
-        },
-        "2018-11": {
-          "peopleAhead": {
-            "count": 200,
-            "known": true,
-            "raw": "About 200 people ahead of you"
-          },
-          "waitTime": {
-            "days": null,
-            "known": false,
-            "raw": "We need more time to process your application"
-          }
-        },
-        "2018-12": {
-          "peopleAhead": {
-            "count": 200,
-            "known": true,
-            "raw": "About 200 people ahead of you"
-          },
-          "waitTime": {
-            "days": null,
-            "known": false,
-            "raw": "We need more time to process your application"
-          }
-        },
-        "2019-01": {
-          "peopleAhead": {
-            "count": 200,
-            "known": true,
-            "raw": "About 200 people ahead of you"
-          },
-          "waitTime": {
-            "days": null,
-            "known": false,
-            "raw": "We need more time to process your application"
-          }
-        },
-        "2019-02": {
-          "peopleAhead": {
-            "count": 200,
-            "known": true,
-            "raw": "About 200 people ahead of you"
-          },
-          "waitTime": {
-            "days": null,
-            "known": false,
-            "raw": "We need more time to process your application"
-          }
-        },
-        "2019-03": {
-          "peopleAhead": {
-            "count": 200,
-            "known": true,
-            "raw": "About 200 people ahead of you"
-          },
-          "waitTime": {
-            "days": null,
-            "known": false,
-            "raw": "We need more time to process your application"
-          }
-        },
-        "2019-04": {
-          "peopleAhead": {
-            "count": 200,
-            "known": true,
-            "raw": "About 200 people ahead of you"
-          },
-          "waitTime": {
-            "days": null,
-            "known": false,
-            "raw": "We need more time to process your application"
-          }
-        },
-        "2019-05": {
-          "peopleAhead": {
-            "count": 200,
-            "known": true,
-            "raw": "About 200 people ahead of you"
-          },
-          "waitTime": {
-            "days": null,
-            "known": false,
-            "raw": "We need more time to process your application"
-          }
-        },
-        "2019-06": {
-          "peopleAhead": {
-            "count": 200,
-            "known": true,
-            "raw": "About 200 people ahead of you"
-          },
-          "waitTime": {
-            "days": null,
-            "known": false,
-            "raw": "We need more time to process your application"
-          }
-        },
-        "2019-07": {
-          "peopleAhead": {
-            "count": 200,
-            "known": true,
-            "raw": "About 200 people ahead of you"
-          },
-          "waitTime": {
-            "days": null,
-            "known": false,
-            "raw": "We need more time to process your application"
-          }
-        },
-        "2019-08": {
-          "peopleAhead": {
-            "count": 300,
-            "known": true,
-            "raw": "About 300 people ahead of you"
-          },
-          "waitTime": {
-            "days": null,
-            "known": false,
-            "raw": "We need more time to process your application"
-          }
-        },
-        "2019-09": {
-          "peopleAhead": {
-            "count": 300,
-            "known": true,
-            "raw": "About 300 people ahead of you"
-          },
-          "waitTime": {
-            "days": null,
-            "known": false,
-            "raw": "We need more time to process your application"
-          }
-        },
-        "2019-10": {
-          "peopleAhead": {
-            "count": 300,
-            "known": true,
-            "raw": "About 300 people ahead of you"
-          },
-          "waitTime": {
-            "days": null,
-            "known": false,
-            "raw": "We need more time to process your application"
-          }
-        },
-        "2019-11": {
-          "peopleAhead": {
-            "count": 300,
-            "known": true,
-            "raw": "About 300 people ahead of you"
-          },
-          "waitTime": {
-            "days": null,
-            "known": false,
-            "raw": "We need more time to process your application"
-          }
-        },
-        "2019-12": {
-          "peopleAhead": {
-            "count": 300,
-            "known": true,
-            "raw": "About 300 people ahead of you"
-          },
-          "waitTime": {
-            "days": null,
-            "known": false,
-            "raw": "We need more time to process your application"
-          }
-        },
-        "2020-01": {
-          "peopleAhead": {
-            "count": 300,
-            "known": true,
-            "raw": "About 300 people ahead of you"
-          },
-          "waitTime": {
-            "days": null,
-            "known": false,
-            "raw": "We need more time to process your application"
-          }
-        },
-        "2020-02": {
-          "peopleAhead": {
-            "count": 300,
-            "known": true,
-            "raw": "About 300 people ahead of you"
-          },
-          "waitTime": {
-            "days": null,
-            "known": false,
-            "raw": "We need more time to process your application"
-          }
-        },
-        "2020-03": {
-          "peopleAhead": {
-            "count": 300,
-            "known": true,
-            "raw": "About 300 people ahead of you"
-          },
-          "waitTime": {
-            "days": null,
-            "known": false,
-            "raw": "We need more time to process your application"
-          }
-        },
-        "2020-04": {
-          "peopleAhead": {
-            "count": 300,
-            "known": true,
-            "raw": "About 300 people ahead of you"
-          },
-          "waitTime": {
-            "days": null,
-            "known": false,
-            "raw": "We need more time to process your application"
-          }
-        },
-        "2020-05": {
-          "peopleAhead": {
-            "count": 300,
-            "known": true,
-            "raw": "About 300 people ahead of you"
-          },
-          "waitTime": {
-            "days": null,
-            "known": false,
-            "raw": "We need more time to process your application"
-          }
-        },
-        "2020-06": {
-          "peopleAhead": {
-            "count": 300,
-            "known": true,
-            "raw": "About 300 people ahead of you"
-          },
-          "waitTime": {
-            "days": null,
-            "known": false,
-            "raw": "We need more time to process your application"
-          }
-        },
-        "2020-07": {
-          "peopleAhead": {
-            "count": 300,
-            "known": true,
-            "raw": "About 300 people ahead of you"
-          },
-          "waitTime": {
-            "days": null,
-            "known": false,
-            "raw": "We need more time to process your application"
-          }
-        },
-        "2020-08": {
-          "peopleAhead": {
-            "count": 300,
-            "known": true,
-            "raw": "About 300 people ahead of you"
-          },
-          "waitTime": {
-            "days": null,
-            "known": false,
-            "raw": "We need more time to process your application"
-          }
-        },
-        "2020-09": {
-          "peopleAhead": {
-            "count": 300,
-            "known": true,
-            "raw": "About 300 people ahead of you"
-          },
-          "waitTime": {
-            "days": null,
-            "known": false,
-            "raw": "We need more time to process your application"
-          }
-        },
-        "2020-10": {
-          "peopleAhead": {
-            "count": 300,
-            "known": true,
-            "raw": "About 300 people ahead of you"
-          },
-          "waitTime": {
-            "days": null,
-            "known": false,
-            "raw": "We need more time to process your application"
-          }
-        },
-        "2020-11": {
-          "peopleAhead": {
-            "count": 300,
-            "known": true,
-            "raw": "About 300 people ahead of you"
-          },
-          "waitTime": {
-            "days": null,
-            "known": false,
-            "raw": "We need more time to process your application"
-          }
-        },
-        "2020-12": {
-          "peopleAhead": {
-            "count": 300,
-            "known": true,
-            "raw": "About 300 people ahead of you"
-          },
-          "waitTime": {
-            "days": null,
-            "known": false,
-            "raw": "We need more time to process your application"
-          }
-        },
-        "2021-01": {
-          "peopleAhead": {
-            "count": 300,
-            "known": true,
-            "raw": "About 300 people ahead of you"
-          },
-          "waitTime": {
-            "days": null,
-            "known": false,
-            "raw": "We need more time to process your application"
-          }
-        },
-        "2021-02": {
-          "peopleAhead": {
-            "count": 300,
-            "known": true,
-            "raw": "About 300 people ahead of you"
-          },
-          "waitTime": {
-            "days": null,
-            "known": false,
-            "raw": "We need more time to process your application"
-          }
-        },
-        "2021-03": {
-          "peopleAhead": {
-            "count": 400,
-            "known": true,
-            "raw": "About 400 people ahead of you"
-          },
-          "waitTime": {
-            "days": 30,
-            "known": true,
-            "raw": "About 1 month left"
-          }
-        },
-        "2021-04": {
-          "peopleAhead": {
-            "count": 400,
-            "known": true,
-            "raw": "About 400 people ahead of you"
-          },
-          "waitTime": {
-            "days": 30,
-            "known": true,
-            "raw": "About 1 month left"
-          }
-        },
-        "2021-05": {
-          "peopleAhead": {
-            "count": 400,
-            "known": true,
-            "raw": "About 400 people ahead of you"
-          },
-          "waitTime": {
-            "days": null,
-            "known": false,
-            "raw": "We need more time to process your application"
-          }
-        },
-        "2021-06": {
-          "peopleAhead": {
-            "count": 400,
-            "known": true,
-            "raw": "About 400 people ahead of you"
-          },
-          "waitTime": {
-            "days": null,
-            "known": false,
-            "raw": "We need more time to process your application"
-          }
-        },
-        "2021-07": {
-          "peopleAhead": {
-            "count": 400,
-            "known": true,
-            "raw": "About 400 people ahead of you"
-          },
-          "waitTime": {
-            "days": null,
-            "known": false,
-            "raw": "We need more time to process your application"
-          }
-        },
-        "2021-08": {
-          "peopleAhead": {
-            "count": 400,
-            "known": true,
-            "raw": "About 400 people ahead of you"
-          },
-          "waitTime": {
-            "days": null,
-            "known": false,
-            "raw": "We need more time to process your application"
-          }
-        },
-        "2021-09": {
-          "peopleAhead": {
-            "count": 400,
-            "known": true,
-            "raw": "About 400 people ahead of you"
-          },
-          "waitTime": {
-            "days": null,
-            "known": false,
-            "raw": "We need more time to process your application"
-          }
-        },
-        "2021-10": {
-          "peopleAhead": {
-            "count": 400,
-            "known": true,
-            "raw": "About 400 people ahead of you"
-          },
-          "waitTime": {
-            "days": null,
-            "known": false,
-            "raw": "We need more time to process your application"
-          }
-        },
-        "2021-11": {
-          "peopleAhead": {
-            "count": 400,
-            "known": true,
-            "raw": "About 400 people ahead of you"
-          },
-          "waitTime": {
-            "days": null,
-            "known": false,
-            "raw": "We need more time to process your application"
-          }
-        },
-        "2021-12": {
-          "peopleAhead": {
-            "count": 400,
-            "known": true,
-            "raw": "About 400 people ahead of you"
-          },
-          "waitTime": {
-            "days": null,
-            "known": false,
-            "raw": "We need more time to process your application"
-          }
-        },
-        "2022-01": {
-          "peopleAhead": {
-            "count": 400,
-            "known": true,
-            "raw": "About 400 people ahead of you"
-          },
-          "waitTime": {
-            "days": null,
-            "known": false,
-            "raw": "We need more time to process your application"
-          }
-        },
-        "2022-02": {
-          "peopleAhead": {
-            "count": 400,
-            "known": true,
-            "raw": "About 400 people ahead of you"
-          },
-          "waitTime": {
-            "days": null,
-            "known": false,
-            "raw": "We need more time to process your application"
-          }
-        },
-        "2022-03": {
-          "peopleAhead": {
-            "count": 400,
-            "known": true,
-            "raw": "About 400 people ahead of you"
-          },
-          "waitTime": {
-            "days": null,
-            "known": false,
-            "raw": "We need more time to process your application"
-          }
-        },
-        "2022-04": {
-          "peopleAhead": {
-            "count": 400,
-            "known": true,
-            "raw": "About 400 people ahead of you"
-          },
-          "waitTime": {
-            "days": null,
-            "known": false,
-            "raw": "We need more time to process your application"
-          }
-        },
-        "2022-05": {
-          "peopleAhead": {
-            "count": 400,
-            "known": true,
-            "raw": "About 400 people ahead of you"
-          },
-          "waitTime": {
-            "days": null,
-            "known": false,
-            "raw": "We need more time to process your application"
-          }
-        },
-        "2022-06": {
-          "peopleAhead": {
-            "count": 400,
-            "known": true,
-            "raw": "About 400 people ahead of you"
-          },
-          "waitTime": {
-            "days": null,
-            "known": false,
-            "raw": "We need more time to process your application"
-          }
-        },
-        "2022-07": {
-          "peopleAhead": {
-            "count": 400,
-            "known": true,
-            "raw": "About 400 people ahead of you"
-          },
-          "waitTime": {
-            "days": null,
-            "known": false,
-            "raw": "We need more time to process your application"
-          }
-        },
-        "2022-08": {
-          "peopleAhead": {
-            "count": 400,
-            "known": true,
-            "raw": "About 400 people ahead of you"
-          },
-          "waitTime": {
-            "days": null,
-            "known": false,
-            "raw": "We need more time to process your application"
-          }
-        },
-        "2022-09": {
-          "peopleAhead": {
-            "count": 400,
-            "known": true,
-            "raw": "About 400 people ahead of you"
-          },
-          "waitTime": {
-            "days": null,
-            "known": false,
-            "raw": "We need more time to process your application"
-          }
-        },
-        "2022-10": {
-          "peopleAhead": {
-            "count": 400,
-            "known": true,
-            "raw": "About 400 people ahead of you"
-          },
-          "waitTime": {
-            "days": null,
-            "known": false,
-            "raw": "We need more time to process your application"
-          }
-        },
-        "2022-11": {
-          "peopleAhead": {
-            "count": 400,
-            "known": true,
-            "raw": "About 400 people ahead of you"
-          },
-          "waitTime": {
-            "days": null,
-            "known": false,
-            "raw": "We need more time to process your application"
-          }
-        },
-        "2022-12": {
-          "peopleAhead": {
-            "count": 400,
-            "known": true,
-            "raw": "About 400 people ahead of you"
-          },
-          "waitTime": {
-            "days": null,
-            "known": false,
-            "raw": "We need more time to process your application"
-          }
-        },
-        "2023-01": {
-          "peopleAhead": {
-            "count": 400,
-            "known": true,
-            "raw": "About 400 people ahead of you"
-          },
-          "waitTime": {
-            "days": null,
-            "known": false,
-            "raw": "We need more time to process your application"
-          }
-        },
-        "2023-02": {
-          "peopleAhead": {
-            "count": 400,
-            "known": true,
-            "raw": "About 400 people ahead of you"
-          },
-          "waitTime": {
-            "days": null,
-            "known": false,
-            "raw": "We need more time to process your application"
-          }
-        },
-        "2023-03": {
-          "peopleAhead": {
-            "count": 400,
-            "known": true,
-            "raw": "About 400 people ahead of you"
-          },
-          "waitTime": {
-            "days": null,
-            "known": false,
-            "raw": "We need more time to process your application"
-          }
-        },
-        "2023-04": {
-          "peopleAhead": {
-            "count": 400,
-            "known": true,
-            "raw": "About 400 people ahead of you"
-          },
-          "waitTime": {
-            "days": null,
-            "known": false,
-            "raw": "We need more time to process your application"
-          }
-        },
-        "2023-05": {
-          "peopleAhead": {
-            "count": 500,
-            "known": true,
-            "raw": "About 500 people ahead of you"
-          },
-          "waitTime": {
-            "days": null,
-            "known": false,
-            "raw": "We need more time to process your application"
-          }
-        },
-        "2023-06": {
-          "peopleAhead": {
-            "count": 500,
-            "known": true,
-            "raw": "About 500 people ahead of you"
-          },
-          "waitTime": {
-            "days": null,
-            "known": false,
-            "raw": "We need more time to process your application"
-          }
-        },
-        "2023-07": {
-          "peopleAhead": {
-            "count": 500,
-            "known": true,
-            "raw": "About 500 people ahead of you"
-          },
-          "waitTime": {
-            "days": null,
-            "known": false,
-            "raw": "We need more time to process your application"
-          }
-        },
-        "2023-08": {
-          "peopleAhead": {
-            "count": 600,
-            "known": true,
-            "raw": "About 600 people ahead of you"
-          },
-          "waitTime": {
-            "days": null,
-            "known": false,
-            "raw": "We need more time to process your application"
-          }
-        },
-        "2023-09": {
-          "peopleAhead": {
-            "count": 700,
-            "known": true,
-            "raw": "About 700 people ahead of you"
-          },
-          "waitTime": {
-            "days": null,
-            "known": false,
-            "raw": "We need more time to process your application"
-          }
-        },
-        "2023-10": {
-          "peopleAhead": {
-            "count": 700,
-            "known": true,
-            "raw": "About 700 people ahead of you"
-          },
-          "waitTime": {
-            "days": null,
-            "known": false,
-            "raw": "We need more time to process your application"
-          }
-        },
-        "2023-11": {
-          "peopleAhead": {
-            "count": 700,
-            "known": true,
-            "raw": "About 700 people ahead of you"
-          },
-          "waitTime": {
-            "days": null,
-            "known": false,
-            "raw": "We need more time to process your application"
-          }
-        },
-        "2023-12": {
-          "peopleAhead": {
-            "count": 800,
-            "known": true,
-            "raw": "About 800 people ahead of you"
-          },
-          "waitTime": {
-            "days": null,
-            "known": false,
-            "raw": "We need more time to process your application"
-          }
-        },
-        "2024-01": {
-          "peopleAhead": {
-            "count": 800,
-            "known": true,
-            "raw": "About 800 people ahead of you"
-          },
-          "waitTime": {
-            "days": null,
-            "known": false,
-            "raw": "We need more time to process your application"
-          }
-        },
-        "2024-02": {
-          "peopleAhead": {
-            "count": 900,
-            "known": true,
-            "raw": "About 900 people ahead of you"
-          },
-          "waitTime": {
-            "days": null,
-            "known": false,
-            "raw": "We need more time to process your application"
-          }
-        },
-        "2024-03": {
-          "peopleAhead": {
-            "count": 1000,
-            "known": true,
-            "raw": "About 1,000 people ahead of you"
-          },
-          "waitTime": {
-            "days": null,
-            "known": false,
-            "raw": "We need more time to process your application"
-          }
-        },
-        "2024-04": {
-          "peopleAhead": {
-            "count": 1100,
-            "known": true,
-            "raw": "About 1,100 people ahead of you"
-          },
-          "waitTime": {
-            "days": null,
-            "known": false,
-            "raw": "We need more time to process your application"
-          }
-        },
-        "2024-05": {
-          "peopleAhead": {
-            "count": 1200,
-            "known": true,
-            "raw": "About 1,200 people ahead of you"
-          },
-          "waitTime": {
-            "days": null,
-            "known": false,
-            "raw": "We need more time to process your application"
-          }
-        },
-        "2024-06": {
-          "peopleAhead": {
-            "count": 1200,
-            "known": true,
-            "raw": "About 1,200 people ahead of you"
-          },
-          "waitTime": {
-            "days": null,
-            "known": false,
-            "raw": "We need more time to process your application"
-          }
-        },
-        "2024-07": {
-          "peopleAhead": {
-            "count": 1200,
-            "known": true,
-            "raw": "About 1,200 people ahead of you"
-          },
-          "waitTime": {
-            "days": null,
-            "known": false,
-            "raw": "We need more time to process your application"
-          }
-        },
-        "2024-08": {
-          "peopleAhead": {
-            "count": 1300,
-            "known": true,
-            "raw": "About 1,300 people ahead of you"
-          },
-          "waitTime": {
-            "days": null,
-            "known": false,
-            "raw": "We need more time to process your application"
-          }
-        },
-        "2024-09": {
-          "peopleAhead": {
-            "count": 1400,
-            "known": true,
-            "raw": "About 1,400 people ahead of you"
-          },
-          "waitTime": {
-            "days": null,
-            "known": false,
-            "raw": "We need more time to process your application"
-          }
-        },
-        "2024-10": {
-          "peopleAhead": {
-            "count": 1400,
-            "known": true,
-            "raw": "About 1,400 people ahead of you"
-          },
-          "waitTime": {
-            "days": null,
-            "known": false,
-            "raw": "We need more time to process your application"
-          }
-        },
-        "2024-11": {
-          "peopleAhead": {
-            "count": 1500,
-            "known": true,
-            "raw": "About 1,500 people ahead of you"
-          },
-          "waitTime": {
-            "days": null,
-            "known": false,
-            "raw": "We need more time to process your application"
-          }
-        },
-        "2024-12": {
-          "peopleAhead": {
-            "count": 1500,
-            "known": true,
-            "raw": "About 1,500 people ahead of you"
-          },
-          "waitTime": {
-            "days": null,
-            "known": false,
-            "raw": "We need more time to process your application"
-          }
-        },
-        "2025-01": {
-          "peopleAhead": {
-            "count": 1600,
-            "known": true,
-            "raw": "About 1,600 people ahead of you"
-          },
-          "waitTime": {
-            "days": null,
-            "known": false,
-            "raw": "We need more time to process your application"
-          }
-        },
-        "2025-02": {
-          "peopleAhead": {
-            "count": 1700,
-            "known": true,
-            "raw": "About 1,700 people ahead of you"
-          },
-          "waitTime": {
-            "days": null,
-            "known": false,
-            "raw": "We need more time to process your application"
-          }
-        },
-        "2025-03": {
-          "peopleAhead": {
-            "count": 1900,
-            "known": true,
-            "raw": "About 1,900 people ahead of you"
-          },
-          "waitTime": {
-            "days": null,
-            "known": false,
-            "raw": "We need more time to process your application"
-          }
-        },
-        "2025-04": {
-          "peopleAhead": {
-            "count": 2300,
-            "known": true,
-            "raw": "About 2,300 people ahead of you"
-          },
-          "waitTime": {
-            "days": null,
-            "known": false,
-            "raw": "We need more time to process your application"
-          }
-        },
-        "2025-05": {
-          "peopleAhead": {
-            "count": 2800,
-            "known": true,
-            "raw": "About 2,800 people ahead of you"
-          },
-          "waitTime": {
-            "days": null,
-            "known": false,
-            "raw": "We need more time to process your application"
-          }
-        },
-        "2025-06": {
-          "peopleAhead": {
-            "count": 2800,
-            "known": true,
-            "raw": "About 2,800 people ahead of you"
-          },
-          "waitTime": {
-            "days": null,
-            "known": false,
-            "raw": "We need more time to process your application"
-          }
-        },
-        "2025-07": {
-          "peopleAhead": {
-            "count": 2800,
-            "known": true,
-            "raw": "About 2,800 people ahead of you"
+            "raw": "About 2,400 people ahead of you"
           },
           "waitTime": {
             "days": null,
@@ -2989,9 +1413,9 @@
         },
         "2025-10": {
           "peopleAhead": {
-            "count": 3500,
+            "count": 3400,
             "known": true,
-            "raw": "About 3,500 people ahead of you"
+            "raw": "About 3,400 people ahead of you"
           },
           "waitTime": {
             "days": null,
@@ -3001,45 +1425,45 @@
         },
         "2025-11": {
           "peopleAhead": {
-            "count": 4100,
+            "count": 3700,
             "known": true,
-            "raw": "About 4,100 people ahead of you"
+            "raw": "About 3,700 people ahead of you"
           },
           "waitTime": {
-            "days": 30,
-            "known": true,
-            "raw": "About 1 month left"
+            "days": null,
+            "known": false,
+            "raw": "We need more time to process your application"
           }
         },
         "2025-12": {
           "peopleAhead": {
-            "count": 5600,
+            "count": 4200,
             "known": true,
-            "raw": "About 5,600 people ahead of you"
+            "raw": "About 4,200 people ahead of you"
           },
           "waitTime": {
-            "days": 30,
-            "known": true,
-            "raw": "About 1 month left"
+            "days": null,
+            "known": false,
+            "raw": "We need more time to process your application"
           }
         },
         "2026-01": {
           "peopleAhead": {
-            "count": 7400,
+            "count": 5100,
             "known": true,
-            "raw": "About 7,400 people ahead of you"
+            "raw": "About 5,100 people ahead of you"
           },
           "waitTime": {
-            "days": 30,
-            "known": true,
-            "raw": "About 1 month left"
+            "days": null,
+            "known": false,
+            "raw": "We need more time to process your application"
           }
         },
         "2026-02": {
           "peopleAhead": {
-            "count": 9600,
+            "count": 6300,
             "known": true,
-            "raw": "About 9,600 people ahead of you"
+            "raw": "About 6,300 people ahead of you"
           },
           "waitTime": {
             "days": 30,
@@ -3049,9 +1473,9 @@
         },
         "2026-03": {
           "peopleAhead": {
-            "count": 11600,
+            "count": 8300,
             "known": true,
-            "raw": "About 11,600 people ahead of you"
+            "raw": "About 8,300 people ahead of you"
           },
           "waitTime": {
             "days": 30,
@@ -3060,6 +1484,42 @@
           }
         },
         "2026-04": {
+          "peopleAhead": {
+            "count": 11000,
+            "known": true,
+            "raw": "About 11,000 people ahead of you"
+          },
+          "waitTime": {
+            "days": 30,
+            "known": true,
+            "raw": "About 1 month left"
+          }
+        },
+        "2026-05": {
+          "peopleAhead": {
+            "count": 13400,
+            "known": true,
+            "raw": "About 13,400 people ahead of you"
+          },
+          "waitTime": {
+            "days": 30,
+            "known": true,
+            "raw": "About 1 month left"
+          }
+        },
+        "2026-06": {
+          "peopleAhead": {
+            "count": 15200,
+            "known": true,
+            "raw": "About 15,200 people ahead of you"
+          },
+          "waitTime": {
+            "days": 30,
+            "known": true,
+            "raw": "About 1 month left"
+          }
+        },
+        "2026-07": {
           "peopleAhead": {
             "count": 17800,
             "known": true,
@@ -3071,11 +1531,1563 @@
             "raw": "About 1 month left"
           }
         },
+        "2026-08": {
+          "peopleAhead": {
+            "count": 22000,
+            "known": true,
+            "raw": "About 22,000 people ahead of you"
+          },
+          "waitTime": {
+            "days": 61,
+            "known": true,
+            "raw": "2 months left"
+          }
+        },
+        "2026-09": {
+          "peopleAhead": {
+            "count": 27000,
+            "known": true,
+            "raw": "About 27,000 people ahead of you"
+          },
+          "waitTime": {
+            "days": 61,
+            "known": true,
+            "raw": "2 months left"
+          }
+        },
+        "2026-10": {
+          "peopleAhead": {
+            "count": 34800,
+            "known": true,
+            "raw": "About 34,800 people ahead of you"
+          },
+          "waitTime": {
+            "days": 91,
+            "known": true,
+            "raw": "3 months left"
+          }
+        },
+        "2026-11": {
+          "peopleAhead": {
+            "count": 44000,
+            "known": true,
+            "raw": "About 44,000 people ahead of you"
+          },
+          "waitTime": {
+            "days": 152,
+            "known": true,
+            "raw": "5 months left"
+          }
+        }
+      },
+      "current": {
+        "days": 183,
+        "known": true,
+        "raw": "About 6 months"
+      },
+      "key": "cec",
+      "label": "Canadian Experience Class",
+      "totalWaiting": {
+        "count": 44000,
+        "known": true,
+        "raw": "About 44,000 people waiting"
+      }
+    },
+    {
+      "byAorMonth": {
+        "2016-01": {
+          "peopleAhead": {
+            "count": 200,
+            "known": true,
+            "raw": "About 200 people ahead of you"
+          },
+          "waitTime": {
+            "days": null,
+            "known": false,
+            "raw": "We need more time to process your application"
+          }
+        },
+        "2016-02": {
+          "peopleAhead": {
+            "count": 200,
+            "known": true,
+            "raw": "About 200 people ahead of you"
+          },
+          "waitTime": {
+            "days": null,
+            "known": false,
+            "raw": "We need more time to process your application"
+          }
+        },
+        "2016-03": {
+          "peopleAhead": {
+            "count": 200,
+            "known": true,
+            "raw": "About 200 people ahead of you"
+          },
+          "waitTime": {
+            "days": null,
+            "known": false,
+            "raw": "We need more time to process your application"
+          }
+        },
+        "2016-04": {
+          "peopleAhead": {
+            "count": 200,
+            "known": true,
+            "raw": "About 200 people ahead of you"
+          },
+          "waitTime": {
+            "days": null,
+            "known": false,
+            "raw": "We need more time to process your application"
+          }
+        },
+        "2016-05": {
+          "peopleAhead": {
+            "count": 200,
+            "known": true,
+            "raw": "About 200 people ahead of you"
+          },
+          "waitTime": {
+            "days": null,
+            "known": false,
+            "raw": "We need more time to process your application"
+          }
+        },
+        "2016-06": {
+          "peopleAhead": {
+            "count": 200,
+            "known": true,
+            "raw": "About 200 people ahead of you"
+          },
+          "waitTime": {
+            "days": null,
+            "known": false,
+            "raw": "We need more time to process your application"
+          }
+        },
+        "2016-07": {
+          "peopleAhead": {
+            "count": 200,
+            "known": true,
+            "raw": "About 200 people ahead of you"
+          },
+          "waitTime": {
+            "days": null,
+            "known": false,
+            "raw": "We need more time to process your application"
+          }
+        },
+        "2016-08": {
+          "peopleAhead": {
+            "count": 200,
+            "known": true,
+            "raw": "About 200 people ahead of you"
+          },
+          "waitTime": {
+            "days": null,
+            "known": false,
+            "raw": "We need more time to process your application"
+          }
+        },
+        "2016-09": {
+          "peopleAhead": {
+            "count": 200,
+            "known": true,
+            "raw": "About 200 people ahead of you"
+          },
+          "waitTime": {
+            "days": null,
+            "known": false,
+            "raw": "We need more time to process your application"
+          }
+        },
+        "2016-10": {
+          "peopleAhead": {
+            "count": 200,
+            "known": true,
+            "raw": "About 200 people ahead of you"
+          },
+          "waitTime": {
+            "days": null,
+            "known": false,
+            "raw": "We need more time to process your application"
+          }
+        },
+        "2016-11": {
+          "peopleAhead": {
+            "count": 200,
+            "known": true,
+            "raw": "About 200 people ahead of you"
+          },
+          "waitTime": {
+            "days": null,
+            "known": false,
+            "raw": "We need more time to process your application"
+          }
+        },
+        "2016-12": {
+          "peopleAhead": {
+            "count": 200,
+            "known": true,
+            "raw": "About 200 people ahead of you"
+          },
+          "waitTime": {
+            "days": null,
+            "known": false,
+            "raw": "We need more time to process your application"
+          }
+        },
+        "2017-01": {
+          "peopleAhead": {
+            "count": 200,
+            "known": true,
+            "raw": "About 200 people ahead of you"
+          },
+          "waitTime": {
+            "days": null,
+            "known": false,
+            "raw": "We need more time to process your application"
+          }
+        },
+        "2017-02": {
+          "peopleAhead": {
+            "count": 200,
+            "known": true,
+            "raw": "About 200 people ahead of you"
+          },
+          "waitTime": {
+            "days": null,
+            "known": false,
+            "raw": "We need more time to process your application"
+          }
+        },
+        "2017-03": {
+          "peopleAhead": {
+            "count": 200,
+            "known": true,
+            "raw": "About 200 people ahead of you"
+          },
+          "waitTime": {
+            "days": null,
+            "known": false,
+            "raw": "We need more time to process your application"
+          }
+        },
+        "2017-04": {
+          "peopleAhead": {
+            "count": 200,
+            "known": true,
+            "raw": "About 200 people ahead of you"
+          },
+          "waitTime": {
+            "days": null,
+            "known": false,
+            "raw": "We need more time to process your application"
+          }
+        },
+        "2017-05": {
+          "peopleAhead": {
+            "count": 200,
+            "known": true,
+            "raw": "About 200 people ahead of you"
+          },
+          "waitTime": {
+            "days": null,
+            "known": false,
+            "raw": "We need more time to process your application"
+          }
+        },
+        "2017-06": {
+          "peopleAhead": {
+            "count": 200,
+            "known": true,
+            "raw": "About 200 people ahead of you"
+          },
+          "waitTime": {
+            "days": null,
+            "known": false,
+            "raw": "We need more time to process your application"
+          }
+        },
+        "2017-07": {
+          "peopleAhead": {
+            "count": 200,
+            "known": true,
+            "raw": "About 200 people ahead of you"
+          },
+          "waitTime": {
+            "days": null,
+            "known": false,
+            "raw": "We need more time to process your application"
+          }
+        },
+        "2017-08": {
+          "peopleAhead": {
+            "count": 200,
+            "known": true,
+            "raw": "About 200 people ahead of you"
+          },
+          "waitTime": {
+            "days": null,
+            "known": false,
+            "raw": "We need more time to process your application"
+          }
+        },
+        "2017-09": {
+          "peopleAhead": {
+            "count": 200,
+            "known": true,
+            "raw": "About 200 people ahead of you"
+          },
+          "waitTime": {
+            "days": null,
+            "known": false,
+            "raw": "We need more time to process your application"
+          }
+        },
+        "2017-10": {
+          "peopleAhead": {
+            "count": 200,
+            "known": true,
+            "raw": "About 200 people ahead of you"
+          },
+          "waitTime": {
+            "days": null,
+            "known": false,
+            "raw": "We need more time to process your application"
+          }
+        },
+        "2017-11": {
+          "peopleAhead": {
+            "count": 200,
+            "known": true,
+            "raw": "About 200 people ahead of you"
+          },
+          "waitTime": {
+            "days": null,
+            "known": false,
+            "raw": "We need more time to process your application"
+          }
+        },
+        "2017-12": {
+          "peopleAhead": {
+            "count": 200,
+            "known": true,
+            "raw": "About 200 people ahead of you"
+          },
+          "waitTime": {
+            "days": null,
+            "known": false,
+            "raw": "We need more time to process your application"
+          }
+        },
+        "2018-01": {
+          "peopleAhead": {
+            "count": 200,
+            "known": true,
+            "raw": "About 200 people ahead of you"
+          },
+          "waitTime": {
+            "days": null,
+            "known": false,
+            "raw": "We need more time to process your application"
+          }
+        },
+        "2018-02": {
+          "peopleAhead": {
+            "count": 200,
+            "known": true,
+            "raw": "About 200 people ahead of you"
+          },
+          "waitTime": {
+            "days": null,
+            "known": false,
+            "raw": "We need more time to process your application"
+          }
+        },
+        "2018-03": {
+          "peopleAhead": {
+            "count": 200,
+            "known": true,
+            "raw": "About 200 people ahead of you"
+          },
+          "waitTime": {
+            "days": null,
+            "known": false,
+            "raw": "We need more time to process your application"
+          }
+        },
+        "2018-04": {
+          "peopleAhead": {
+            "count": 200,
+            "known": true,
+            "raw": "About 200 people ahead of you"
+          },
+          "waitTime": {
+            "days": null,
+            "known": false,
+            "raw": "We need more time to process your application"
+          }
+        },
+        "2018-05": {
+          "peopleAhead": {
+            "count": 200,
+            "known": true,
+            "raw": "About 200 people ahead of you"
+          },
+          "waitTime": {
+            "days": null,
+            "known": false,
+            "raw": "We need more time to process your application"
+          }
+        },
+        "2018-06": {
+          "peopleAhead": {
+            "count": 200,
+            "known": true,
+            "raw": "About 200 people ahead of you"
+          },
+          "waitTime": {
+            "days": null,
+            "known": false,
+            "raw": "We need more time to process your application"
+          }
+        },
+        "2018-07": {
+          "peopleAhead": {
+            "count": 200,
+            "known": true,
+            "raw": "About 200 people ahead of you"
+          },
+          "waitTime": {
+            "days": null,
+            "known": false,
+            "raw": "We need more time to process your application"
+          }
+        },
+        "2018-08": {
+          "peopleAhead": {
+            "count": 200,
+            "known": true,
+            "raw": "About 200 people ahead of you"
+          },
+          "waitTime": {
+            "days": null,
+            "known": false,
+            "raw": "We need more time to process your application"
+          }
+        },
+        "2018-09": {
+          "peopleAhead": {
+            "count": 200,
+            "known": true,
+            "raw": "About 200 people ahead of you"
+          },
+          "waitTime": {
+            "days": null,
+            "known": false,
+            "raw": "We need more time to process your application"
+          }
+        },
+        "2018-10": {
+          "peopleAhead": {
+            "count": 200,
+            "known": true,
+            "raw": "About 200 people ahead of you"
+          },
+          "waitTime": {
+            "days": null,
+            "known": false,
+            "raw": "We need more time to process your application"
+          }
+        },
+        "2018-11": {
+          "peopleAhead": {
+            "count": 200,
+            "known": true,
+            "raw": "About 200 people ahead of you"
+          },
+          "waitTime": {
+            "days": null,
+            "known": false,
+            "raw": "We need more time to process your application"
+          }
+        },
+        "2018-12": {
+          "peopleAhead": {
+            "count": 200,
+            "known": true,
+            "raw": "About 200 people ahead of you"
+          },
+          "waitTime": {
+            "days": null,
+            "known": false,
+            "raw": "We need more time to process your application"
+          }
+        },
+        "2019-01": {
+          "peopleAhead": {
+            "count": 200,
+            "known": true,
+            "raw": "About 200 people ahead of you"
+          },
+          "waitTime": {
+            "days": null,
+            "known": false,
+            "raw": "We need more time to process your application"
+          }
+        },
+        "2019-02": {
+          "peopleAhead": {
+            "count": 200,
+            "known": true,
+            "raw": "About 200 people ahead of you"
+          },
+          "waitTime": {
+            "days": null,
+            "known": false,
+            "raw": "We need more time to process your application"
+          }
+        },
+        "2019-03": {
+          "peopleAhead": {
+            "count": 200,
+            "known": true,
+            "raw": "About 200 people ahead of you"
+          },
+          "waitTime": {
+            "days": null,
+            "known": false,
+            "raw": "We need more time to process your application"
+          }
+        },
+        "2019-04": {
+          "peopleAhead": {
+            "count": 200,
+            "known": true,
+            "raw": "About 200 people ahead of you"
+          },
+          "waitTime": {
+            "days": null,
+            "known": false,
+            "raw": "We need more time to process your application"
+          }
+        },
+        "2019-05": {
+          "peopleAhead": {
+            "count": 200,
+            "known": true,
+            "raw": "About 200 people ahead of you"
+          },
+          "waitTime": {
+            "days": null,
+            "known": false,
+            "raw": "We need more time to process your application"
+          }
+        },
+        "2019-06": {
+          "peopleAhead": {
+            "count": 200,
+            "known": true,
+            "raw": "About 200 people ahead of you"
+          },
+          "waitTime": {
+            "days": null,
+            "known": false,
+            "raw": "We need more time to process your application"
+          }
+        },
+        "2019-07": {
+          "peopleAhead": {
+            "count": 200,
+            "known": true,
+            "raw": "About 200 people ahead of you"
+          },
+          "waitTime": {
+            "days": null,
+            "known": false,
+            "raw": "We need more time to process your application"
+          }
+        },
+        "2019-08": {
+          "peopleAhead": {
+            "count": 200,
+            "known": true,
+            "raw": "About 200 people ahead of you"
+          },
+          "waitTime": {
+            "days": null,
+            "known": false,
+            "raw": "We need more time to process your application"
+          }
+        },
+        "2019-09": {
+          "peopleAhead": {
+            "count": 200,
+            "known": true,
+            "raw": "About 200 people ahead of you"
+          },
+          "waitTime": {
+            "days": null,
+            "known": false,
+            "raw": "We need more time to process your application"
+          }
+        },
+        "2019-10": {
+          "peopleAhead": {
+            "count": 300,
+            "known": true,
+            "raw": "About 300 people ahead of you"
+          },
+          "waitTime": {
+            "days": null,
+            "known": false,
+            "raw": "We need more time to process your application"
+          }
+        },
+        "2019-11": {
+          "peopleAhead": {
+            "count": 300,
+            "known": true,
+            "raw": "About 300 people ahead of you"
+          },
+          "waitTime": {
+            "days": null,
+            "known": false,
+            "raw": "We need more time to process your application"
+          }
+        },
+        "2019-12": {
+          "peopleAhead": {
+            "count": 300,
+            "known": true,
+            "raw": "About 300 people ahead of you"
+          },
+          "waitTime": {
+            "days": null,
+            "known": false,
+            "raw": "We need more time to process your application"
+          }
+        },
+        "2020-01": {
+          "peopleAhead": {
+            "count": 300,
+            "known": true,
+            "raw": "About 300 people ahead of you"
+          },
+          "waitTime": {
+            "days": null,
+            "known": false,
+            "raw": "We need more time to process your application"
+          }
+        },
+        "2020-02": {
+          "peopleAhead": {
+            "count": 300,
+            "known": true,
+            "raw": "About 300 people ahead of you"
+          },
+          "waitTime": {
+            "days": null,
+            "known": false,
+            "raw": "We need more time to process your application"
+          }
+        },
+        "2020-03": {
+          "peopleAhead": {
+            "count": 300,
+            "known": true,
+            "raw": "About 300 people ahead of you"
+          },
+          "waitTime": {
+            "days": null,
+            "known": false,
+            "raw": "We need more time to process your application"
+          }
+        },
+        "2020-04": {
+          "peopleAhead": {
+            "count": 300,
+            "known": true,
+            "raw": "About 300 people ahead of you"
+          },
+          "waitTime": {
+            "days": null,
+            "known": false,
+            "raw": "We need more time to process your application"
+          }
+        },
+        "2020-05": {
+          "peopleAhead": {
+            "count": 300,
+            "known": true,
+            "raw": "About 300 people ahead of you"
+          },
+          "waitTime": {
+            "days": null,
+            "known": false,
+            "raw": "We need more time to process your application"
+          }
+        },
+        "2020-06": {
+          "peopleAhead": {
+            "count": 300,
+            "known": true,
+            "raw": "About 300 people ahead of you"
+          },
+          "waitTime": {
+            "days": null,
+            "known": false,
+            "raw": "We need more time to process your application"
+          }
+        },
+        "2020-07": {
+          "peopleAhead": {
+            "count": 300,
+            "known": true,
+            "raw": "About 300 people ahead of you"
+          },
+          "waitTime": {
+            "days": null,
+            "known": false,
+            "raw": "We need more time to process your application"
+          }
+        },
+        "2020-08": {
+          "peopleAhead": {
+            "count": 300,
+            "known": true,
+            "raw": "About 300 people ahead of you"
+          },
+          "waitTime": {
+            "days": null,
+            "known": false,
+            "raw": "We need more time to process your application"
+          }
+        },
+        "2020-09": {
+          "peopleAhead": {
+            "count": 300,
+            "known": true,
+            "raw": "About 300 people ahead of you"
+          },
+          "waitTime": {
+            "days": null,
+            "known": false,
+            "raw": "We need more time to process your application"
+          }
+        },
+        "2020-10": {
+          "peopleAhead": {
+            "count": 300,
+            "known": true,
+            "raw": "About 300 people ahead of you"
+          },
+          "waitTime": {
+            "days": null,
+            "known": false,
+            "raw": "We need more time to process your application"
+          }
+        },
+        "2020-11": {
+          "peopleAhead": {
+            "count": 300,
+            "known": true,
+            "raw": "About 300 people ahead of you"
+          },
+          "waitTime": {
+            "days": null,
+            "known": false,
+            "raw": "We need more time to process your application"
+          }
+        },
+        "2020-12": {
+          "peopleAhead": {
+            "count": 300,
+            "known": true,
+            "raw": "About 300 people ahead of you"
+          },
+          "waitTime": {
+            "days": null,
+            "known": false,
+            "raw": "We need more time to process your application"
+          }
+        },
+        "2021-01": {
+          "peopleAhead": {
+            "count": 300,
+            "known": true,
+            "raw": "About 300 people ahead of you"
+          },
+          "waitTime": {
+            "days": null,
+            "known": false,
+            "raw": "We need more time to process your application"
+          }
+        },
+        "2021-02": {
+          "peopleAhead": {
+            "count": 300,
+            "known": true,
+            "raw": "About 300 people ahead of you"
+          },
+          "waitTime": {
+            "days": null,
+            "known": false,
+            "raw": "We need more time to process your application"
+          }
+        },
+        "2021-03": {
+          "peopleAhead": {
+            "count": 300,
+            "known": true,
+            "raw": "About 300 people ahead of you"
+          },
+          "waitTime": {
+            "days": 30,
+            "known": true,
+            "raw": "About 1 month left"
+          }
+        },
+        "2021-04": {
+          "peopleAhead": {
+            "count": 300,
+            "known": true,
+            "raw": "About 300 people ahead of you"
+          },
+          "waitTime": {
+            "days": 30,
+            "known": true,
+            "raw": "About 1 month left"
+          }
+        },
+        "2021-05": {
+          "peopleAhead": {
+            "count": 300,
+            "known": true,
+            "raw": "About 300 people ahead of you"
+          },
+          "waitTime": {
+            "days": null,
+            "known": false,
+            "raw": "We need more time to process your application"
+          }
+        },
+        "2021-06": {
+          "peopleAhead": {
+            "count": 300,
+            "known": true,
+            "raw": "About 300 people ahead of you"
+          },
+          "waitTime": {
+            "days": null,
+            "known": false,
+            "raw": "We need more time to process your application"
+          }
+        },
+        "2021-07": {
+          "peopleAhead": {
+            "count": 300,
+            "known": true,
+            "raw": "About 300 people ahead of you"
+          },
+          "waitTime": {
+            "days": null,
+            "known": false,
+            "raw": "We need more time to process your application"
+          }
+        },
+        "2021-08": {
+          "peopleAhead": {
+            "count": 300,
+            "known": true,
+            "raw": "About 300 people ahead of you"
+          },
+          "waitTime": {
+            "days": null,
+            "known": false,
+            "raw": "We need more time to process your application"
+          }
+        },
+        "2021-09": {
+          "peopleAhead": {
+            "count": 300,
+            "known": true,
+            "raw": "About 300 people ahead of you"
+          },
+          "waitTime": {
+            "days": null,
+            "known": false,
+            "raw": "We need more time to process your application"
+          }
+        },
+        "2021-10": {
+          "peopleAhead": {
+            "count": 300,
+            "known": true,
+            "raw": "About 300 people ahead of you"
+          },
+          "waitTime": {
+            "days": null,
+            "known": false,
+            "raw": "We need more time to process your application"
+          }
+        },
+        "2021-11": {
+          "peopleAhead": {
+            "count": 300,
+            "known": true,
+            "raw": "About 300 people ahead of you"
+          },
+          "waitTime": {
+            "days": null,
+            "known": false,
+            "raw": "We need more time to process your application"
+          }
+        },
+        "2021-12": {
+          "peopleAhead": {
+            "count": 300,
+            "known": true,
+            "raw": "About 300 people ahead of you"
+          },
+          "waitTime": {
+            "days": null,
+            "known": false,
+            "raw": "We need more time to process your application"
+          }
+        },
+        "2022-01": {
+          "peopleAhead": {
+            "count": 300,
+            "known": true,
+            "raw": "About 300 people ahead of you"
+          },
+          "waitTime": {
+            "days": null,
+            "known": false,
+            "raw": "We need more time to process your application"
+          }
+        },
+        "2022-02": {
+          "peopleAhead": {
+            "count": 300,
+            "known": true,
+            "raw": "About 300 people ahead of you"
+          },
+          "waitTime": {
+            "days": null,
+            "known": false,
+            "raw": "We need more time to process your application"
+          }
+        },
+        "2022-03": {
+          "peopleAhead": {
+            "count": 300,
+            "known": true,
+            "raw": "About 300 people ahead of you"
+          },
+          "waitTime": {
+            "days": null,
+            "known": false,
+            "raw": "We need more time to process your application"
+          }
+        },
+        "2022-04": {
+          "peopleAhead": {
+            "count": 300,
+            "known": true,
+            "raw": "About 300 people ahead of you"
+          },
+          "waitTime": {
+            "days": null,
+            "known": false,
+            "raw": "We need more time to process your application"
+          }
+        },
+        "2022-05": {
+          "peopleAhead": {
+            "count": 300,
+            "known": true,
+            "raw": "About 300 people ahead of you"
+          },
+          "waitTime": {
+            "days": null,
+            "known": false,
+            "raw": "We need more time to process your application"
+          }
+        },
+        "2022-06": {
+          "peopleAhead": {
+            "count": 300,
+            "known": true,
+            "raw": "About 300 people ahead of you"
+          },
+          "waitTime": {
+            "days": null,
+            "known": false,
+            "raw": "We need more time to process your application"
+          }
+        },
+        "2022-07": {
+          "peopleAhead": {
+            "count": 300,
+            "known": true,
+            "raw": "About 300 people ahead of you"
+          },
+          "waitTime": {
+            "days": null,
+            "known": false,
+            "raw": "We need more time to process your application"
+          }
+        },
+        "2022-08": {
+          "peopleAhead": {
+            "count": 300,
+            "known": true,
+            "raw": "About 300 people ahead of you"
+          },
+          "waitTime": {
+            "days": null,
+            "known": false,
+            "raw": "We need more time to process your application"
+          }
+        },
+        "2022-09": {
+          "peopleAhead": {
+            "count": 300,
+            "known": true,
+            "raw": "About 300 people ahead of you"
+          },
+          "waitTime": {
+            "days": null,
+            "known": false,
+            "raw": "We need more time to process your application"
+          }
+        },
+        "2022-10": {
+          "peopleAhead": {
+            "count": 300,
+            "known": true,
+            "raw": "About 300 people ahead of you"
+          },
+          "waitTime": {
+            "days": null,
+            "known": false,
+            "raw": "We need more time to process your application"
+          }
+        },
+        "2022-11": {
+          "peopleAhead": {
+            "count": 400,
+            "known": true,
+            "raw": "About 400 people ahead of you"
+          },
+          "waitTime": {
+            "days": null,
+            "known": false,
+            "raw": "We need more time to process your application"
+          }
+        },
+        "2022-12": {
+          "peopleAhead": {
+            "count": 400,
+            "known": true,
+            "raw": "About 400 people ahead of you"
+          },
+          "waitTime": {
+            "days": null,
+            "known": false,
+            "raw": "We need more time to process your application"
+          }
+        },
+        "2023-01": {
+          "peopleAhead": {
+            "count": 400,
+            "known": true,
+            "raw": "About 400 people ahead of you"
+          },
+          "waitTime": {
+            "days": null,
+            "known": false,
+            "raw": "We need more time to process your application"
+          }
+        },
+        "2023-02": {
+          "peopleAhead": {
+            "count": 400,
+            "known": true,
+            "raw": "About 400 people ahead of you"
+          },
+          "waitTime": {
+            "days": null,
+            "known": false,
+            "raw": "We need more time to process your application"
+          }
+        },
+        "2023-03": {
+          "peopleAhead": {
+            "count": 400,
+            "known": true,
+            "raw": "About 400 people ahead of you"
+          },
+          "waitTime": {
+            "days": null,
+            "known": false,
+            "raw": "We need more time to process your application"
+          }
+        },
+        "2023-04": {
+          "peopleAhead": {
+            "count": 400,
+            "known": true,
+            "raw": "About 400 people ahead of you"
+          },
+          "waitTime": {
+            "days": null,
+            "known": false,
+            "raw": "We need more time to process your application"
+          }
+        },
+        "2023-05": {
+          "peopleAhead": {
+            "count": 500,
+            "known": true,
+            "raw": "About 500 people ahead of you"
+          },
+          "waitTime": {
+            "days": null,
+            "known": false,
+            "raw": "We need more time to process your application"
+          }
+        },
+        "2023-06": {
+          "peopleAhead": {
+            "count": 500,
+            "known": true,
+            "raw": "About 500 people ahead of you"
+          },
+          "waitTime": {
+            "days": null,
+            "known": false,
+            "raw": "We need more time to process your application"
+          }
+        },
+        "2023-07": {
+          "peopleAhead": {
+            "count": 500,
+            "known": true,
+            "raw": "About 500 people ahead of you"
+          },
+          "waitTime": {
+            "days": null,
+            "known": false,
+            "raw": "We need more time to process your application"
+          }
+        },
+        "2023-08": {
+          "peopleAhead": {
+            "count": 600,
+            "known": true,
+            "raw": "About 600 people ahead of you"
+          },
+          "waitTime": {
+            "days": null,
+            "known": false,
+            "raw": "We need more time to process your application"
+          }
+        },
+        "2023-09": {
+          "peopleAhead": {
+            "count": 700,
+            "known": true,
+            "raw": "About 700 people ahead of you"
+          },
+          "waitTime": {
+            "days": null,
+            "known": false,
+            "raw": "We need more time to process your application"
+          }
+        },
+        "2023-10": {
+          "peopleAhead": {
+            "count": 700,
+            "known": true,
+            "raw": "About 700 people ahead of you"
+          },
+          "waitTime": {
+            "days": null,
+            "known": false,
+            "raw": "We need more time to process your application"
+          }
+        },
+        "2023-11": {
+          "peopleAhead": {
+            "count": 700,
+            "known": true,
+            "raw": "About 700 people ahead of you"
+          },
+          "waitTime": {
+            "days": null,
+            "known": false,
+            "raw": "We need more time to process your application"
+          }
+        },
+        "2023-12": {
+          "peopleAhead": {
+            "count": 700,
+            "known": true,
+            "raw": "About 700 people ahead of you"
+          },
+          "waitTime": {
+            "days": null,
+            "known": false,
+            "raw": "We need more time to process your application"
+          }
+        },
+        "2024-01": {
+          "peopleAhead": {
+            "count": 800,
+            "known": true,
+            "raw": "About 800 people ahead of you"
+          },
+          "waitTime": {
+            "days": null,
+            "known": false,
+            "raw": "We need more time to process your application"
+          }
+        },
+        "2024-02": {
+          "peopleAhead": {
+            "count": 800,
+            "known": true,
+            "raw": "About 800 people ahead of you"
+          },
+          "waitTime": {
+            "days": null,
+            "known": false,
+            "raw": "We need more time to process your application"
+          }
+        },
+        "2024-03": {
+          "peopleAhead": {
+            "count": 900,
+            "known": true,
+            "raw": "About 900 people ahead of you"
+          },
+          "waitTime": {
+            "days": null,
+            "known": false,
+            "raw": "We need more time to process your application"
+          }
+        },
+        "2024-04": {
+          "peopleAhead": {
+            "count": 1100,
+            "known": true,
+            "raw": "About 1,100 people ahead of you"
+          },
+          "waitTime": {
+            "days": null,
+            "known": false,
+            "raw": "We need more time to process your application"
+          }
+        },
+        "2024-05": {
+          "peopleAhead": {
+            "count": 1100,
+            "known": true,
+            "raw": "About 1,100 people ahead of you"
+          },
+          "waitTime": {
+            "days": null,
+            "known": false,
+            "raw": "We need more time to process your application"
+          }
+        },
+        "2024-06": {
+          "peopleAhead": {
+            "count": 1100,
+            "known": true,
+            "raw": "About 1,100 people ahead of you"
+          },
+          "waitTime": {
+            "days": null,
+            "known": false,
+            "raw": "We need more time to process your application"
+          }
+        },
+        "2024-07": {
+          "peopleAhead": {
+            "count": 1100,
+            "known": true,
+            "raw": "About 1,100 people ahead of you"
+          },
+          "waitTime": {
+            "days": null,
+            "known": false,
+            "raw": "We need more time to process your application"
+          }
+        },
+        "2024-08": {
+          "peopleAhead": {
+            "count": 1200,
+            "known": true,
+            "raw": "About 1,200 people ahead of you"
+          },
+          "waitTime": {
+            "days": null,
+            "known": false,
+            "raw": "We need more time to process your application"
+          }
+        },
+        "2024-09": {
+          "peopleAhead": {
+            "count": 1300,
+            "known": true,
+            "raw": "About 1,300 people ahead of you"
+          },
+          "waitTime": {
+            "days": null,
+            "known": false,
+            "raw": "We need more time to process your application"
+          }
+        },
+        "2024-10": {
+          "peopleAhead": {
+            "count": 1400,
+            "known": true,
+            "raw": "About 1,400 people ahead of you"
+          },
+          "waitTime": {
+            "days": null,
+            "known": false,
+            "raw": "We need more time to process your application"
+          }
+        },
+        "2024-11": {
+          "peopleAhead": {
+            "count": 1400,
+            "known": true,
+            "raw": "About 1,400 people ahead of you"
+          },
+          "waitTime": {
+            "days": null,
+            "known": false,
+            "raw": "We need more time to process your application"
+          }
+        },
+        "2024-12": {
+          "peopleAhead": {
+            "count": 1400,
+            "known": true,
+            "raw": "About 1,400 people ahead of you"
+          },
+          "waitTime": {
+            "days": null,
+            "known": false,
+            "raw": "We need more time to process your application"
+          }
+        },
+        "2025-01": {
+          "peopleAhead": {
+            "count": 1600,
+            "known": true,
+            "raw": "About 1,600 people ahead of you"
+          },
+          "waitTime": {
+            "days": null,
+            "known": false,
+            "raw": "We need more time to process your application"
+          }
+        },
+        "2025-02": {
+          "peopleAhead": {
+            "count": 1600,
+            "known": true,
+            "raw": "About 1,600 people ahead of you"
+          },
+          "waitTime": {
+            "days": null,
+            "known": false,
+            "raw": "We need more time to process your application"
+          }
+        },
+        "2025-03": {
+          "peopleAhead": {
+            "count": 1700,
+            "known": true,
+            "raw": "About 1,700 people ahead of you"
+          },
+          "waitTime": {
+            "days": null,
+            "known": false,
+            "raw": "We need more time to process your application"
+          }
+        },
+        "2025-04": {
+          "peopleAhead": {
+            "count": 2200,
+            "known": true,
+            "raw": "About 2,200 people ahead of you"
+          },
+          "waitTime": {
+            "days": null,
+            "known": false,
+            "raw": "We need more time to process your application"
+          }
+        },
+        "2025-05": {
+          "peopleAhead": {
+            "count": 2600,
+            "known": true,
+            "raw": "About 2,600 people ahead of you"
+          },
+          "waitTime": {
+            "days": null,
+            "known": false,
+            "raw": "We need more time to process your application"
+          }
+        },
+        "2025-06": {
+          "peopleAhead": {
+            "count": 2600,
+            "known": true,
+            "raw": "About 2,600 people ahead of you"
+          },
+          "waitTime": {
+            "days": null,
+            "known": false,
+            "raw": "We need more time to process your application"
+          }
+        },
+        "2025-07": {
+          "peopleAhead": {
+            "count": 2600,
+            "known": true,
+            "raw": "About 2,600 people ahead of you"
+          },
+          "waitTime": {
+            "days": null,
+            "known": false,
+            "raw": "We need more time to process your application"
+          }
+        },
+        "2025-08": {
+          "peopleAhead": {
+            "count": 2700,
+            "known": true,
+            "raw": "About 2,700 people ahead of you"
+          },
+          "waitTime": {
+            "days": null,
+            "known": false,
+            "raw": "We need more time to process your application"
+          }
+        },
+        "2025-09": {
+          "peopleAhead": {
+            "count": 2800,
+            "known": true,
+            "raw": "About 2,800 people ahead of you"
+          },
+          "waitTime": {
+            "days": null,
+            "known": false,
+            "raw": "We need more time to process your application"
+          }
+        },
+        "2025-10": {
+          "peopleAhead": {
+            "count": 3200,
+            "known": true,
+            "raw": "About 3,200 people ahead of you"
+          },
+          "waitTime": {
+            "days": null,
+            "known": false,
+            "raw": "We need more time to process your application"
+          }
+        },
+        "2025-11": {
+          "peopleAhead": {
+            "count": 3800,
+            "known": true,
+            "raw": "About 3,800 people ahead of you"
+          },
+          "waitTime": {
+            "days": null,
+            "known": false,
+            "raw": "We need more time to process your application"
+          }
+        },
+        "2025-12": {
+          "peopleAhead": {
+            "count": 5100,
+            "known": true,
+            "raw": "About 5,100 people ahead of you"
+          },
+          "waitTime": {
+            "days": 30,
+            "known": true,
+            "raw": "About 1 month left"
+          }
+        },
+        "2026-01": {
+          "peopleAhead": {
+            "count": 6600,
+            "known": true,
+            "raw": "About 6,600 people ahead of you"
+          },
+          "waitTime": {
+            "days": 30,
+            "known": true,
+            "raw": "About 1 month left"
+          }
+        },
+        "2026-02": {
+          "peopleAhead": {
+            "count": 8400,
+            "known": true,
+            "raw": "About 8,400 people ahead of you"
+          },
+          "waitTime": {
+            "days": 30,
+            "known": true,
+            "raw": "About 1 month left"
+          }
+        },
+        "2026-03": {
+          "peopleAhead": {
+            "count": 10000,
+            "known": true,
+            "raw": "About 10,000 people ahead of you"
+          },
+          "waitTime": {
+            "days": 30,
+            "known": true,
+            "raw": "About 1 month left"
+          }
+        },
+        "2026-04": {
+          "peopleAhead": {
+            "count": 15000,
+            "known": true,
+            "raw": "About 15,000 people ahead of you"
+          },
+          "waitTime": {
+            "days": 30,
+            "known": true,
+            "raw": "About 1 month left"
+          }
+        },
         "2026-05": {
           "peopleAhead": {
-            "count": 22700,
+            "count": 19100,
             "known": true,
-            "raw": "About 22,700 people ahead of you"
+            "raw": "About 19,100 people ahead of you"
           },
           "waitTime": {
             "days": 61,
@@ -3085,9 +3097,9 @@
         },
         "2026-06": {
           "peopleAhead": {
-            "count": 28500,
+            "count": 23900,
             "known": true,
-            "raw": "About 28,500 people ahead of you"
+            "raw": "About 23,900 people ahead of you"
           },
           "waitTime": {
             "days": 91,
@@ -3097,9 +3109,9 @@
         },
         "2026-07": {
           "peopleAhead": {
-            "count": 31200,
+            "count": 26200,
             "known": true,
-            "raw": "About 31,200 people ahead of you"
+            "raw": "About 26,200 people ahead of you"
           },
           "waitTime": {
             "days": 91,
@@ -3109,9 +3121,9 @@
         },
         "2026-08": {
           "peopleAhead": {
-            "count": 37100,
+            "count": 31200,
             "known": true,
-            "raw": "About 37,100 people ahead of you"
+            "raw": "About 31,200 people ahead of you"
           },
           "waitTime": {
             "days": 122,
@@ -3121,21 +3133,33 @@
         },
         "2026-09": {
           "peopleAhead": {
-            "count": 47200,
+            "count": 39500,
             "known": true,
-            "raw": "About 47,200 people ahead of you"
+            "raw": "About 39,500 people ahead of you"
           },
           "waitTime": {
-            "days": 183,
+            "days": 152,
             "known": true,
-            "raw": "6 months left"
+            "raw": "5 months left"
           }
         },
         "2026-10": {
           "peopleAhead": {
-            "count": 60100,
+            "count": 50600,
             "known": true,
-            "raw": "About 60,100 people ahead of you"
+            "raw": "About 50,600 people ahead of you"
+          },
+          "waitTime": {
+            "days": 213,
+            "known": true,
+            "raw": "7 months left"
+          }
+        },
+        "2026-11": {
+          "peopleAhead": {
+            "count": 53900,
+            "known": true,
+            "raw": "About 53,900 people ahead of you"
           },
           "waitTime": {
             "days": 244,
@@ -3152,9 +3176,9 @@
       "key": "fsw",
       "label": "Federal Skilled Worker",
       "totalWaiting": {
-        "count": 60100,
+        "count": 53900,
         "known": true,
-        "raw": "About 60,100 people waiting"
+        "raw": "About 53,900 people waiting"
       }
     },
     {
@@ -3919,7 +3943,7 @@
           "peopleAhead": {
             "count": 100,
             "known": true,
-            "raw": "About 100 people ahead of you"
+            "raw": "Less than 100 people ahead of you"
           },
           "waitTime": {
             "days": null,
@@ -3931,7 +3955,7 @@
           "peopleAhead": {
             "count": 100,
             "known": true,
-            "raw": "About 100 people ahead of you"
+            "raw": "Less than 100 people ahead of you"
           },
           "waitTime": {
             "days": null,
@@ -3943,7 +3967,7 @@
           "peopleAhead": {
             "count": 100,
             "known": true,
-            "raw": "About 100 people ahead of you"
+            "raw": "Less than 100 people ahead of you"
           },
           "waitTime": {
             "days": null,
@@ -4121,9 +4145,9 @@
         },
         "2022-09": {
           "peopleAhead": {
-            "count": 200,
+            "count": 100,
             "known": true,
-            "raw": "About 200 people ahead of you"
+            "raw": "About 100 people ahead of you"
           },
           "waitTime": {
             "days": null,
@@ -4193,9 +4217,9 @@
         },
         "2023-03": {
           "peopleAhead": {
-            "count": 300,
+            "count": 200,
             "known": true,
-            "raw": "About 300 people ahead of you"
+            "raw": "About 200 people ahead of you"
           },
           "waitTime": {
             "days": null,
@@ -4229,9 +4253,9 @@
         },
         "2023-06": {
           "peopleAhead": {
-            "count": 400,
+            "count": 300,
             "known": true,
-            "raw": "About 400 people ahead of you"
+            "raw": "About 300 people ahead of you"
           },
           "waitTime": {
             "days": null,
@@ -4397,9 +4421,9 @@
         },
         "2024-08": {
           "peopleAhead": {
-            "count": 1900,
+            "count": 1800,
             "known": true,
-            "raw": "About 1,900 people ahead of you"
+            "raw": "About 1,800 people ahead of you"
           },
           "waitTime": {
             "days": null,
@@ -4481,9 +4505,9 @@
         },
         "2025-03": {
           "peopleAhead": {
-            "count": 3100,
+            "count": 3000,
             "known": true,
-            "raw": "About 3,100 people ahead of you"
+            "raw": "About 3,000 people ahead of you"
           },
           "waitTime": {
             "days": 30,
@@ -4493,9 +4517,9 @@
         },
         "2025-04": {
           "peopleAhead": {
-            "count": 3400,
+            "count": 3300,
             "known": true,
-            "raw": "About 3,400 people ahead of you"
+            "raw": "About 3,300 people ahead of you"
           },
           "waitTime": {
             "days": 30,
@@ -4505,9 +4529,9 @@
         },
         "2025-05": {
           "peopleAhead": {
-            "count": 3700,
+            "count": 3600,
             "known": true,
-            "raw": "About 3,700 people ahead of you"
+            "raw": "About 3,600 people ahead of you"
           },
           "waitTime": {
             "days": 30,
@@ -4529,14 +4553,14 @@
         },
         "2025-07": {
           "peopleAhead": {
-            "count": 4100,
+            "count": 4000,
             "known": true,
-            "raw": "About 4,100 people ahead of you"
+            "raw": "About 4,000 people ahead of you"
           },
           "waitTime": {
-            "days": 30,
-            "known": true,
-            "raw": "About 1 month left"
+            "days": null,
+            "known": false,
+            "raw": "We need more time to process your application"
           }
         },
         "2025-08": {
@@ -4553,9 +4577,9 @@
         },
         "2025-09": {
           "peopleAhead": {
-            "count": 4400,
+            "count": 4300,
             "known": true,
-            "raw": "About 4,400 people ahead of you"
+            "raw": "About 4,300 people ahead of you"
           },
           "waitTime": {
             "days": null,
@@ -4565,9 +4589,9 @@
         },
         "2025-10": {
           "peopleAhead": {
-            "count": 4500,
+            "count": 4400,
             "known": true,
-            "raw": "About 4,500 people ahead of you"
+            "raw": "About 4,400 people ahead of you"
           },
           "waitTime": {
             "days": 61,
@@ -4589,9 +4613,9 @@
         },
         "2025-12": {
           "peopleAhead": {
-            "count": 5100,
+            "count": 5000,
             "known": true,
-            "raw": "About 5,100 people ahead of you"
+            "raw": "About 5,000 people ahead of you"
           },
           "waitTime": {
             "days": 61,
@@ -4601,9 +4625,9 @@
         },
         "2026-01": {
           "peopleAhead": {
-            "count": 6000,
+            "count": 5900,
             "known": true,
-            "raw": "About 6,000 people ahead of you"
+            "raw": "About 5,900 people ahead of you"
           },
           "waitTime": {
             "days": 61,
@@ -4613,9 +4637,21 @@
         },
         "2026-02": {
           "peopleAhead": {
-            "count": 6500,
+            "count": 6300,
             "known": true,
-            "raw": "About 6,500 people ahead of you"
+            "raw": "About 6,300 people ahead of you"
+          },
+          "waitTime": {
+            "days": 61,
+            "known": true,
+            "raw": "2 months left"
+          }
+        },
+        "2026-03": {
+          "peopleAhead": {
+            "count": 6700,
+            "known": true,
+            "raw": "About 6,700 people ahead of you"
           },
           "waitTime": {
             "days": 91,
@@ -4623,7 +4659,7 @@
             "raw": "3 months left"
           }
         },
-        "2026-03": {
+        "2026-04": {
           "peopleAhead": {
             "count": 6900,
             "known": true,
@@ -4635,7 +4671,7 @@
             "raw": "3 months left"
           }
         },
-        "2026-04": {
+        "2026-05": {
           "peopleAhead": {
             "count": 7100,
             "known": true,
@@ -4647,11 +4683,11 @@
             "raw": "3 months left"
           }
         },
-        "2026-05": {
+        "2026-06": {
           "peopleAhead": {
-            "count": 7300,
+            "count": 7400,
             "known": true,
-            "raw": "About 7,300 people ahead of you"
+            "raw": "About 7,400 people ahead of you"
           },
           "waitTime": {
             "days": 91,
@@ -4659,7 +4695,7 @@
             "raw": "3 months left"
           }
         },
-        "2026-06": {
+        "2026-07": {
           "peopleAhead": {
             "count": 7700,
             "known": true,
@@ -4671,7 +4707,7 @@
             "raw": "3 months left"
           }
         },
-        "2026-07": {
+        "2026-08": {
           "peopleAhead": {
             "count": 8200,
             "known": true,
@@ -4683,11 +4719,11 @@
             "raw": "3 months left"
           }
         },
-        "2026-08": {
+        "2026-09": {
           "peopleAhead": {
-            "count": 9100,
+            "count": 8900,
             "known": true,
-            "raw": "About 9,100 people ahead of you"
+            "raw": "About 8,900 people ahead of you"
           },
           "waitTime": {
             "days": 122,
@@ -4695,11 +4731,11 @@
             "raw": "4 months left"
           }
         },
-        "2026-09": {
+        "2026-10": {
           "peopleAhead": {
-            "count": 10800,
+            "count": 11500,
             "known": true,
-            "raw": "About 10,800 people ahead of you"
+            "raw": "About 11,500 people ahead of you"
           },
           "waitTime": {
             "days": 152,
@@ -4707,11 +4743,11 @@
             "raw": "5 months left"
           }
         },
-        "2026-10": {
+        "2026-11": {
           "peopleAhead": {
-            "count": 13800,
+            "count": 14300,
             "known": true,
-            "raw": "About 13,800 people ahead of you"
+            "raw": "About 14,300 people ahead of you"
           },
           "waitTime": {
             "days": 183,
@@ -4728,9 +4764,9 @@
       "key": "pnp-ee",
       "label": "Provincial Nominee (Express Entry)",
       "totalWaiting": {
-        "count": 13800,
+        "count": 14300,
         "known": true,
-        "raw": "About 13,800 people waiting"
+        "raw": "About 14,300 people waiting"
       }
     },
     {
@@ -5015,7 +5051,7 @@
           "peopleAhead": {
             "count": 100,
             "known": true,
-            "raw": "Less than 100 people ahead of you"
+            "raw": "About 100 people ahead of you"
           },
           "waitTime": {
             "days": null,
@@ -5027,7 +5063,7 @@
           "peopleAhead": {
             "count": 100,
             "known": true,
-            "raw": "Less than 100 people ahead of you"
+            "raw": "About 100 people ahead of you"
           },
           "waitTime": {
             "days": null,
@@ -5039,7 +5075,7 @@
           "peopleAhead": {
             "count": 100,
             "known": true,
-            "raw": "Less than 100 people ahead of you"
+            "raw": "About 100 people ahead of you"
           },
           "waitTime": {
             "days": null,
@@ -5289,9 +5325,9 @@
         },
         "2019-11": {
           "peopleAhead": {
-            "count": 100,
+            "count": 200,
             "known": true,
-            "raw": "About 100 people ahead of you"
+            "raw": "About 200 people ahead of you"
           },
           "waitTime": {
             "days": null,
@@ -5301,9 +5337,9 @@
         },
         "2019-12": {
           "peopleAhead": {
-            "count": 100,
+            "count": 200,
             "known": true,
-            "raw": "About 100 people ahead of you"
+            "raw": "About 200 people ahead of you"
           },
           "waitTime": {
             "days": null,
@@ -5577,9 +5613,9 @@
         },
         "2021-11": {
           "peopleAhead": {
-            "count": 600,
+            "count": 700,
             "known": true,
-            "raw": "About 600 people ahead of you"
+            "raw": "About 700 people ahead of you"
           },
           "waitTime": {
             "days": null,
@@ -5769,9 +5805,9 @@
         },
         "2023-03": {
           "peopleAhead": {
-            "count": 2300,
+            "count": 2200,
             "known": true,
-            "raw": "About 2,300 people ahead of you"
+            "raw": "About 2,200 people ahead of you"
           },
           "waitTime": {
             "days": null,
@@ -5853,9 +5889,9 @@
         },
         "2023-10": {
           "peopleAhead": {
-            "count": 4300,
+            "count": 4200,
             "known": true,
-            "raw": "About 4,300 people ahead of you"
+            "raw": "About 4,200 people ahead of you"
           },
           "waitTime": {
             "days": null,
@@ -5889,9 +5925,9 @@
         },
         "2024-01": {
           "peopleAhead": {
-            "count": 5700,
+            "count": 5600,
             "known": true,
-            "raw": "About 5,700 people ahead of you"
+            "raw": "About 5,600 people ahead of you"
           },
           "waitTime": {
             "days": null,
@@ -5901,9 +5937,9 @@
         },
         "2024-02": {
           "peopleAhead": {
-            "count": 6200,
+            "count": 6100,
             "known": true,
-            "raw": "About 6,200 people ahead of you"
+            "raw": "About 6,100 people ahead of you"
           },
           "waitTime": {
             "days": null,
@@ -5913,9 +5949,9 @@
         },
         "2024-03": {
           "peopleAhead": {
-            "count": 6700,
+            "count": 6600,
             "known": true,
-            "raw": "About 6,700 people ahead of you"
+            "raw": "About 6,600 people ahead of you"
           },
           "waitTime": {
             "days": null,
@@ -5961,9 +5997,9 @@
         },
         "2024-07": {
           "peopleAhead": {
-            "count": 9600,
+            "count": 9500,
             "known": true,
-            "raw": "About 9,600 people ahead of you"
+            "raw": "About 9,500 people ahead of you"
           },
           "waitTime": {
             "days": 30,
@@ -5973,9 +6009,9 @@
         },
         "2024-08": {
           "peopleAhead": {
-            "count": 10700,
+            "count": 10600,
             "known": true,
-            "raw": "About 10,700 people ahead of you"
+            "raw": "About 10,600 people ahead of you"
           },
           "waitTime": {
             "days": 30,
@@ -5985,9 +6021,9 @@
         },
         "2024-09": {
           "peopleAhead": {
-            "count": 12000,
+            "count": 11800,
             "known": true,
-            "raw": "About 12,000 people ahead of you"
+            "raw": "About 11,800 people ahead of you"
           },
           "waitTime": {
             "days": 30,
@@ -5997,9 +6033,9 @@
         },
         "2024-10": {
           "peopleAhead": {
-            "count": 13900,
+            "count": 13400,
             "known": true,
-            "raw": "About 13,900 people ahead of you"
+            "raw": "About 13,400 people ahead of you"
           },
           "waitTime": {
             "days": 30,
@@ -6009,9 +6045,9 @@
         },
         "2024-11": {
           "peopleAhead": {
-            "count": 16100,
+            "count": 15200,
             "known": true,
-            "raw": "About 16,100 people ahead of you"
+            "raw": "About 15,200 people ahead of you"
           },
           "waitTime": {
             "days": 30,
@@ -6021,9 +6057,9 @@
         },
         "2024-12": {
           "peopleAhead": {
-            "count": 17800,
+            "count": 16600,
             "known": true,
-            "raw": "About 17,800 people ahead of you"
+            "raw": "About 16,600 people ahead of you"
           },
           "waitTime": {
             "days": 30,
@@ -6033,21 +6069,21 @@
         },
         "2025-01": {
           "peopleAhead": {
-            "count": 19100,
+            "count": 17800,
             "known": true,
-            "raw": "About 19,100 people ahead of you"
+            "raw": "About 17,800 people ahead of you"
           },
           "waitTime": {
-            "days": 30,
+            "days": 61,
             "known": true,
-            "raw": "About 1 month left"
+            "raw": "2 months left"
           }
         },
         "2025-02": {
           "peopleAhead": {
-            "count": 19900,
+            "count": 18500,
             "known": true,
-            "raw": "About 19,900 people ahead of you"
+            "raw": "About 18,500 people ahead of you"
           },
           "waitTime": {
             "days": 61,
@@ -6057,9 +6093,9 @@
         },
         "2025-03": {
           "peopleAhead": {
-            "count": 20900,
+            "count": 19500,
             "known": true,
-            "raw": "About 20,900 people ahead of you"
+            "raw": "About 19,500 people ahead of you"
           },
           "waitTime": {
             "days": 61,
@@ -6069,9 +6105,9 @@
         },
         "2025-04": {
           "peopleAhead": {
-            "count": 21900,
+            "count": 20400,
             "known": true,
-            "raw": "About 21,900 people ahead of you"
+            "raw": "About 20,400 people ahead of you"
           },
           "waitTime": {
             "days": 61,
@@ -6081,9 +6117,9 @@
         },
         "2025-05": {
           "peopleAhead": {
-            "count": 22700,
+            "count": 21200,
             "known": true,
-            "raw": "About 22,700 people ahead of you"
+            "raw": "About 21,200 people ahead of you"
           },
           "waitTime": {
             "days": 61,
@@ -6093,9 +6129,9 @@
         },
         "2025-06": {
           "peopleAhead": {
-            "count": 23400,
+            "count": 21800,
             "known": true,
-            "raw": "About 23,400 people ahead of you"
+            "raw": "About 21,800 people ahead of you"
           },
           "waitTime": {
             "days": 61,
@@ -6105,9 +6141,9 @@
         },
         "2025-07": {
           "peopleAhead": {
-            "count": 24100,
+            "count": 22400,
             "known": true,
-            "raw": "About 24,100 people ahead of you"
+            "raw": "About 22,400 people ahead of you"
           },
           "waitTime": {
             "days": 61,
@@ -6117,9 +6153,9 @@
         },
         "2025-08": {
           "peopleAhead": {
-            "count": 24900,
+            "count": 23100,
             "known": true,
-            "raw": "About 24,900 people ahead of you"
+            "raw": "About 23,100 people ahead of you"
           },
           "waitTime": {
             "days": 61,
@@ -6129,9 +6165,9 @@
         },
         "2025-09": {
           "peopleAhead": {
-            "count": 25800,
+            "count": 23900,
             "known": true,
-            "raw": "About 25,800 people ahead of you"
+            "raw": "About 23,900 people ahead of you"
           },
           "waitTime": {
             "days": 61,
@@ -6141,9 +6177,9 @@
         },
         "2025-10": {
           "peopleAhead": {
-            "count": 26800,
+            "count": 24700,
             "known": true,
-            "raw": "About 26,800 people ahead of you"
+            "raw": "About 24,700 people ahead of you"
           },
           "waitTime": {
             "days": 61,
@@ -6153,9 +6189,9 @@
         },
         "2025-11": {
           "peopleAhead": {
-            "count": 28100,
+            "count": 25900,
             "known": true,
-            "raw": "About 28,100 people ahead of you"
+            "raw": "About 25,900 people ahead of you"
           },
           "waitTime": {
             "days": 91,
@@ -6165,9 +6201,9 @@
         },
         "2025-12": {
           "peopleAhead": {
-            "count": 30300,
+            "count": 27400,
             "known": true,
-            "raw": "About 30,300 people ahead of you"
+            "raw": "About 27,400 people ahead of you"
           },
           "waitTime": {
             "days": 91,
@@ -6177,9 +6213,9 @@
         },
         "2026-01": {
           "peopleAhead": {
-            "count": 32800,
+            "count": 29300,
             "known": true,
-            "raw": "About 32,800 people ahead of you"
+            "raw": "About 29,300 people ahead of you"
           },
           "waitTime": {
             "days": 91,
@@ -6189,21 +6225,21 @@
         },
         "2026-02": {
           "peopleAhead": {
-            "count": 35800,
+            "count": 31200,
             "known": true,
-            "raw": "About 35,800 people ahead of you"
+            "raw": "About 31,200 people ahead of you"
           },
           "waitTime": {
-            "days": 122,
+            "days": 91,
             "known": true,
-            "raw": "4 months left"
+            "raw": "3 months left"
           }
         },
         "2026-03": {
           "peopleAhead": {
-            "count": 41900,
+            "count": 34600,
             "known": true,
-            "raw": "About 41,900 people ahead of you"
+            "raw": "About 34,600 people ahead of you"
           },
           "waitTime": {
             "days": 122,
@@ -6213,9 +6249,21 @@
         },
         "2026-04": {
           "peopleAhead": {
-            "count": 49900,
+            "count": 40200,
             "known": true,
-            "raw": "About 49,900 people ahead of you"
+            "raw": "About 40,200 people ahead of you"
+          },
+          "waitTime": {
+            "days": 122,
+            "known": true,
+            "raw": "4 months left"
+          }
+        },
+        "2026-05": {
+          "peopleAhead": {
+            "count": 46300,
+            "known": true,
+            "raw": "About 46,300 people ahead of you"
           },
           "waitTime": {
             "days": 152,
@@ -6223,11 +6271,11 @@
             "raw": "5 months left"
           }
         },
-        "2026-05": {
+        "2026-06": {
           "peopleAhead": {
-            "count": 56600,
+            "count": 52800,
             "known": true,
-            "raw": "About 56,600 people ahead of you"
+            "raw": "About 52,800 people ahead of you"
           },
           "waitTime": {
             "days": 183,
@@ -6235,11 +6283,11 @@
             "raw": "6 months left"
           }
         },
-        "2026-06": {
+        "2026-07": {
           "peopleAhead": {
-            "count": 63200,
+            "count": 59200,
             "known": true,
-            "raw": "About 63,200 people ahead of you"
+            "raw": "About 59,200 people ahead of you"
           },
           "waitTime": {
             "days": 213,
@@ -6247,11 +6295,11 @@
             "raw": "7 months left"
           }
         },
-        "2026-07": {
+        "2026-08": {
           "peopleAhead": {
-            "count": 69700,
+            "count": 65200,
             "known": true,
-            "raw": "About 69,700 people ahead of you"
+            "raw": "About 65,200 people ahead of you"
           },
           "waitTime": {
             "days": 244,
@@ -6259,11 +6307,11 @@
             "raw": "8 months left"
           }
         },
-        "2026-08": {
+        "2026-09": {
           "peopleAhead": {
-            "count": 75700,
+            "count": 71700,
             "known": true,
-            "raw": "About 75,700 people ahead of you"
+            "raw": "About 71,700 people ahead of you"
           },
           "waitTime": {
             "days": 274,
@@ -6271,11 +6319,11 @@
             "raw": "9 months left"
           }
         },
-        "2026-09": {
+        "2026-10": {
           "peopleAhead": {
-            "count": 82200,
+            "count": 79900,
             "known": true,
-            "raw": "About 82,200 people ahead of you"
+            "raw": "About 79,900 people ahead of you"
           },
           "waitTime": {
             "days": 304,
@@ -6283,33 +6331,33 @@
             "raw": "10 months left"
           }
         },
-        "2026-10": {
+        "2026-11": {
           "peopleAhead": {
-            "count": 90200,
+            "count": 88800,
             "known": true,
-            "raw": "About 90,200 people ahead of you"
+            "raw": "About 88,800 people ahead of you"
           },
           "waitTime": {
-            "days": 335,
+            "days": 365,
             "known": true,
-            "raw": "11 months left"
+            "raw": "12 months left"
           }
         }
       },
       "current": {
-        "days": 365,
+        "days": 396,
         "known": true,
-        "raw": "About 12 months"
+        "raw": "About 13 months"
       },
       "key": "pnp-base",
       "label": "Provincial Nominee (base, non-EE)",
       "totalWaiting": {
-        "count": 90200,
+        "count": 88800,
         "known": true,
-        "raw": "About 90,200 people waiting"
+        "raw": "About 88,800 people waiting"
       }
     }
   ],
   "updateInterval": "monthly",
-  "updatedUpstream": "November 17, 2026"
+  "updatedUpstream": "December 7, 2026"
 }
