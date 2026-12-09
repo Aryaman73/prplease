@@ -250,12 +250,17 @@ function applicantAndProjection(hw: HighWage, last: LastDraw, sinceChange: boole
 
   /* Projection outputs */
   const figureAfter = el('span', { class: 'figure__value' });
-  const figureDelta = el('span', { class: 'figure__label' });
+  const lastLine = el('p', { class: 'hw-last' });
   const figureRange = el('p', { class: 'hw-range' });
   const baseNote = el('p', { class: 'paper__note' });
   const chartHost = el('div', { class: 'chart__host' });
   const tierBody = el('tbody', {});
-  const sizeInput = el('input', { class: 'hw-input', attrs: { id: 'hw-size', type: 'number', min: '100', step: '100' } });
+  // Filled once with the last draw's size; cleared, it falls back to that size without refilling, so it can be retyped.
+  const sizeInput = el('input', {
+    class: 'hw-input',
+    attrs: { id: 'hw-size', type: 'number', min: '100', step: '100', placeholder: String(last.invitations) },
+  });
+  sizeInput.value = String(last.invitations);
 
   const shareBar = el('div', {
     class: 'hw-share',
@@ -283,11 +288,10 @@ function applicantAndProjection(hw: HighWage, last: LastDraw, sinceChange: boole
   const update = () => {
     const n = size ?? last.invitations;
     const result = projectNow(hw, n);
-    if (size === null) sizeInput.value = String(last.invitations);
 
     figureAfter.textContent = String(result.after);
     const delta = result.after - last.crsCutoff;
-    figureDelta.textContent = `${delta >= 0 ? '+' : ''}${delta} points`;
+    lastLine.textContent = `Last CEC draw: No. ${last.number} on ${longDate(last.date)}${sinceChange ? '' : ' (before the change)'}, ${int(last.invitations)} invited at ${last.crsCutoff}. Projected ${delta === 0 ? 'the same' : `${Math.abs(delta)} point${Math.abs(delta) === 1 ? '' : 's'} ${delta > 0 ? 'higher' : 'lower'}`}.`;
     figureRange.textContent = result.low === result.high ? '' : `Likely ${result.low}–${result.high}`;
     baseNote.textContent = drawnSince
       ? `For a CEC draw of ${int(n)}, from the pool on ${snapshot} less the ${int(last.invitations)} invited in No. ${last.number} on ${longDate(last.date)}. That is the pool just after that draw: new profiles push the cutoff up roughly 1–2 points for each week until the next one, and category draws in between can pull it down.`
@@ -380,13 +384,11 @@ function applicantAndProjection(hw: HighWage, last: LastDraw, sinceChange: boole
       el(
         'div',
         { class: 'figure hw-figure' },
-        el('span', { class: 'figure__label', text: `No. ${last.number}${sinceChange ? '' : ' (before the change)'}` }),
-        el('span', { class: 'figure__value', text: String(last.crsCutoff) }),
-        el('span', { class: 'figure__label', text: '→' }),
+        el('span', { class: 'figure__label', text: 'Projected cutoff' }),
         figureAfter,
-        figureDelta,
       ),
       figureRange,
+      lastLine,
       baseNote,
       ...(atSnapshot
         ? [
