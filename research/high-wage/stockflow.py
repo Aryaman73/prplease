@@ -154,9 +154,16 @@ def start_point(knots):
 # band at every post-change snapshot, plus the cutoff of any post-change CEC draw. A fit
 # that needs an implausible listed share, can't reach the band at all, or gets 461-500 grossly
 # wrong, is ruled out.
+post_draws_exist = any(r["category"] == "cec" and r["invitations"] and r["crsCutoff"] and day(r["date"]) >= eff
+                       for r in data["rounds"])
 BONUS = {"2.0x": 70, "1.5x": 40, "1.3x": 20}
 TIER_KEYS = ["2.0x", "1.5x", "1.3x", "none"]
 MAX_LISTED = 0.75  # well above any source (CEC immigrants in the 2021 Census: 61%)
+# How far a fit may miss the latest 501-600 band. 5% while the snapshots were the only post-change
+# evidence; 8% once a CEC cutoff pins the CEC count above it directly. From 6 December the band grows
+# faster than any fit that also matches the 550 cutoff of 9 December allows, so the excess is most
+# likely candidates outside CEC (job-offer points), which the band can't tell apart.
+MAX_BAND_MISS = 0.08 if post_draws_exist else 0.05
 MAX_BELOW_MISS = 0.5  # 461-500 isn't fitted (the 27 October French draw took thousands from it), so only gross misses count
 PRESETS = os.path.join(HERE, "presets.json")
 EXPORT_TOP = HI  # the shifted stock reaches past 640
@@ -256,8 +263,10 @@ def recalibrate(fits):
     default = presets[0]
     latest = max(post_snaps)
     obs = {t: bands["501-600"] for t, (_, bands) in post_snaps.items()}
+    # stockDate: the day `stock` describes, the latest snapshot or post-change CEC draw (after that draw).
     out = {"effective": EFFECTIVE, "asOf": dt.date.fromordinal(latest).isoformat(), "poolAsOf": post_snaps[latest][0],
-           "previousPoolAsOf": pre_snap[0], "maxListed": MAX_LISTED, "defaultPreset": default["key"],
+           "stockDate": dt.date.fromordinal(until).isoformat(),
+           "previousPoolAsOf": pre_snap[0], "maxListed": MAX_LISTED, "maxBandMiss": MAX_BAND_MISS, "defaultPreset": default["key"],
            "observed": {}, "previous": {}, "variants": [], "stock": {}, "from": EXPORT_LO}
     for b, *_ in BANDS:
         out["observed"][b] = post_snaps[latest][1].get(b)
@@ -302,7 +311,7 @@ def recalibrate(fits):
             listed = 1 - shares["none"]
             miss = (band - obs[latest]) / obs[latest]
             reason = None
-            if abs(miss) > 0.05:
+            if abs(miss) > MAX_BAND_MISS:
                 reason = f"can't reach the 501-600 band (best {round(band):,} with {listed:.0%} listed)"
             elif listed > MAX_LISTED:
                 reason = f"needs {listed:.0%} of CEC candidates in listed tiers"
@@ -323,6 +332,9 @@ def recalibrate(fits):
                     if v["key"] == "central":
                         out["byTier"] = {t: [round(float(x), 1) for x in final[t][col(EXPORT_LO):col(EXPORT_TOP) + 1]]
                                          for t in TIER_KEYS}
+                        # The same fit at the latest snapshot, before any CEC draw held after it.
+                        out["snapshotStock"] = [round(float(x), 1)
+                                                for x in sum(sn[latest].values())[col(EXPORT_LO):col(EXPORT_TOP) + 1]]
             print(f"  {v['key']:15} {p['key']:18} factor {k:.2f} listed {listed:.0%} 501-600 {band:,.0f} "
                   f"vs {obs[latest]:,}" + (f"  RULED OUT: {reason}" if reason else ""))
         entry["ruledOut"] = entry["mixes"][default["key"]]["ruledOut"]

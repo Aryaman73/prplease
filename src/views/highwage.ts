@@ -1,18 +1,17 @@
 import { renderShift } from '../chart/shift';
 import { el, field } from '../dom';
 import { int, stampDate } from '../format';
-import { project, projectNow, TIERS } from '../highwage/model';
-import type { Draws, HighWage, Occupation, Round, StockBase, WageTier } from '../types';
+import { place, projectNow, TIERS } from '../highwage/model';
+import type { Draws, HighWage, Occupation, TrackEntry, WageTier } from '../types';
 
 /**
- * High Wage — the November 2026 high-wage occupation points: what they are, a NOC
- * lookup, a score check against the projected next CEC cutoff, and an audit of how
- * the first post-change pool moved against what the model expected.
+ * Next CEC Draw — a score check against the projected next CEC cutoff, the record of
+ * past projections against real draws, and the November 2026 high-wage occupation
+ * points that moved the cutoffs (what they are, and a NOC lookup).
  *
- * The projection comes from the latest post-change pool snapshot: stockflow.py runs
- * each pre-change fit past 3 November with the bonus applied and refits the tier
- * shares to that pool. Once a CEC round has been held under the new rules, its real
- * cutoff is shown beside the projection.
+ * The projection comes from research/high-wage/stockflow.py: the pre-change fit run past
+ * 3 November with the bonus applied, refitted to every post-change pool snapshot and CEC
+ * draw, and exported as the pool just after the latest of them.
  */
 
 const STORAGE_KEY = 'prplease:high-wage';
@@ -114,23 +113,37 @@ export function renderHighWage(draws: Draws, hw: HighWage | null): HTMLElement {
   if (!hw) return unavailable();
 
   const effective = Date.parse(`${hw.effective}T00:00:00Z`);
-  const cecRounds = draws.rounds.filter(
-    (r) => r.category === CEC && r.crsCutoff !== null && r.invitations !== null,
+  // Newest first: CEC rounds held under the new rules.
+  const postCec = draws.rounds.filter(
+    (r) => r.category === CEC && r.crsCutoff !== null && r.invitations !== null && Date.parse(`${r.date}T00:00:00Z`) >= effective,
   );
-  // Newest first: the pre-change CEC rounds the stock-flow model was fitted through.
-  const bases = hw.stockflow.bases;
-  // The first CEC round held under the new rules, if there has been one.
-  const actual = [...cecRounds].reverse().find((r) => Date.parse(`${r.date}T00:00:00Z`) >= effective) ?? null;
+  const preLast = hw.stockflow.bases[0];
+  const lastRound = postCec[0];
+  const last: LastDraw | null = lastRound
+    ? { number: lastRound.number, date: lastRound.date, crsCutoff: lastRound.crsCutoff!, invitations: lastRound.invitations! }
+    : preLast
+      ? { number: preLast.number, date: preLast.date, crsCutoff: preLast.crsCutoff, invitations: preLast.invitations }
+      : null;
 
   return el(
     'div',
     {},
-    directive(hw),
     // Spread, not wrapped: papers are spaced by `.paper + .paper`, which only
     // matches siblings, so a wrapper element would leave them touching.
-    ...(bases.length ? applicantAndProjection(hw, bases, actual) : [el('p', { class: 'empty', text: 'No CEC round to project from.' })]),
+    ...(last ? applicantAndProjection(hw, last, postCec.length > 0) : [el('p', { class: 'empty', text: 'No CEC round to project from.' })]),
+    trackRecord(hw.track ?? []),
+    directive(hw),
+    occupationLookup(hw),
     finePrint(hw),
   );
+}
+
+/** The CEC draw the projection starts from: the latest under the new rules, else the last before. */
+interface LastDraw {
+  number: string;
+  date: string;
+  crsCutoff: number;
+  invitations: number;
 }
 
 /* ── The rule, in plain terms ──────────────────────────────────────────────── */
@@ -210,21 +223,18 @@ function poolDate(asOf: string): string {
   return Number.isNaN(d.getTime()) ? asOf : longDate(d.toISOString().slice(0, 10));
 }
 
-function applicantAndProjection(hw: HighWage, bases: StockBase[], actual: Round | null): HTMLElement[] {
+function applicantAndProjection(hw: HighWage, last: LastDraw, sinceChange: boolean): HTMLElement[] {
   const applicant = load();
   const recal = hw.stockflow.recalibration;
-  const last = bases[0]!;
   const defaultPreset = hw.presets.find((p) => p.key === recal.defaultPreset) ?? hw.presets[0]!;
   const central = recal.variants.find((v) => v.key === 'central') ?? recal.variants[0]!;
   const fitted = central.mixes[defaultPreset.key]!;
   const shares = fitted.shares;
-  const assumedListed = 1 - defaultPreset.shares.none;
   const snapshot = poolDate(recal.poolAsOf);
-
-  // What this page projected before the pool moved: the last pre-change round, rescored
-  // with the default shares. Kept so the refit can be read against it.
-  const before = project(hw, { base: last, shares: defaultPreset.shares });
-  const lastStock = before.today;
+  const stockDate = recal.stockDate ?? recal.asOf;
+  // The pool at the snapshot, before any CEC draw held after it: the chart's first series.
+  const atSnapshot = recal.snapshotStock ? place(recal.snapshotStock, recal.from) : null;
+  const drawnSince = stockDate > recal.asOf;
 
   let size: number | null = null;
   let disposeChart: (() => void) | null = null;
@@ -243,7 +253,6 @@ function applicantAndProjection(hw: HighWage, bases: StockBase[], actual: Round 
   const figureDelta = el('span', { class: 'figure__label' });
   const figureRange = el('p', { class: 'hw-range' });
   const baseNote = el('p', { class: 'paper__note' });
-  const actualLine = el('div', { class: 'fields hw-actual' });
   const chartHost = el('div', { class: 'chart__host' });
   const tierBody = el('tbody', {});
   const sizeInput = el('input', { class: 'hw-input', attrs: { id: 'hw-size', type: 'number', min: '100', step: '100' } });
@@ -280,20 +289,17 @@ function applicantAndProjection(hw: HighWage, bases: StockBase[], actual: Round 
     const delta = result.after - last.crsCutoff;
     figureDelta.textContent = `${delta >= 0 ? '+' : ''}${delta} points`;
     figureRange.textContent = result.low === result.high ? '' : `Likely ${result.low}–${result.high}`;
-    baseNote.textContent = `From the pool on ${snapshot}, for a CEC draw of ${int(n)}. No CEC draw had been held since No. ${last.number}, so the pool had about five extra weeks of new profiles as well as the bonus.`;
-
-    actualLine.replaceChildren();
-    if (actual) {
-      actualLine.append(
-        field(`Actual · No. ${actual.number} · ${stampDate(actual.date)}`, `${int(actual.crsCutoff)} (${int(actual.invitations)} invited)`),
-      );
-    }
+    baseNote.textContent = drawnSince
+      ? `For a CEC draw of ${int(n)}, from the pool on ${snapshot} less the ${int(last.invitations)} invited in No. ${last.number} on ${longDate(last.date)}. That is the pool just after that draw: new profiles push the cutoff up roughly 1–2 points for each week until the next one, and category draws in between can pull it down.`
+      : `For a CEC draw of ${int(n)}, from the pool on ${snapshot}. New profiles push the cutoff up roughly 1–2 points for each week until the draw, and category draws in between can pull it down.`;
 
     disposeChart?.();
-    disposeChart = renderShift(chartHost, {
-      today: lastStock, shifted: result.now, before: last.crsCutoff, after: result.after,
-      labels: { today: stampDate(last.date), shifted: stampDate(recal.asOf) },
-    });
+    if (atSnapshot) {
+      disposeChart = renderShift(chartHost, {
+        today: atSnapshot, shifted: result.now, before: last.crsCutoff, after: result.after,
+        labels: { today: stampDate(recal.asOf), shifted: stampDate(stockDate) },
+      });
+    }
 
     const invited = TIERS.map((t) => result.invitedByTier[t]);
     const total = invited.reduce((a, b) => a + b, 0) || 1;
@@ -374,23 +380,26 @@ function applicantAndProjection(hw: HighWage, bases: StockBase[], actual: Round 
       el(
         'div',
         { class: 'figure hw-figure' },
-        el('span', { class: 'figure__label', text: `No. ${last.number}` }),
+        el('span', { class: 'figure__label', text: `No. ${last.number}${sinceChange ? '' : ' (before the change)'}` }),
         el('span', { class: 'figure__value', text: String(last.crsCutoff) }),
         el('span', { class: 'figure__label', text: '→' }),
         figureAfter,
         figureDelta,
       ),
       figureRange,
-      actualLine,
       baseNote,
-      el(
-        'div',
-        { class: 'hw-legend' },
-        el('span', {}, el('i', { class: 'shift-key shift-key--today' }), `Before the last pre-change draw (${stampDate(last.date)})`),
-        el('span', {}, el('i', { class: 'shift-key shift-key--after' }), `Pool on ${stampDate(recal.asOf)}, with the bonus`),
-      ),
-      chartHost,
-      el('p', { class: 'hw-hint', text: 'CEC candidates per 5-point bin, as the stock-flow model estimates them. IRCC only publishes 501–600 as one band, so the shape inside it is the model’s.' }),
+      ...(atSnapshot
+        ? [
+            el(
+              'div',
+              { class: 'hw-legend' },
+              el('span', {}, el('i', { class: 'shift-key shift-key--today' }), `Pool on ${stampDate(recal.asOf)}`),
+              el('span', {}, el('i', { class: 'shift-key shift-key--after' }), drawnSince ? `After No. ${last.number} (${stampDate(stockDate)})` : `Pool on ${stampDate(stockDate)}`),
+            ),
+            chartHost,
+            el('p', { class: 'hw-hint', text: 'CEC candidates per 5-point bin, as the stock-flow model estimates them. IRCC only publishes 501–600 as one band, so the shape inside it is the model’s.' }),
+          ]
+        : []),
       el(
         'section',
         { class: 'hw-assumptions' },
@@ -399,12 +408,12 @@ function applicantAndProjection(hw: HighWage, bases: StockBase[], actual: Round 
         el(
           'div',
           { class: 'hw-control hw-share-block' },
-          el('span', { class: 'inspect__label', text: `Who is in which tier, fitted to the ${stampDate(recal.asOf)} pool` }),
+          el('span', { class: 'inspect__label', text: `Who is in which tier, fitted to the pool since the change` }),
           shareBar,
           shareKeys,
           el('p', {
             class: 'hw-hint',
-            text: `${defaultPreset.label}, scaled until the model reproduces the pool's 501–600 band: ${Math.round(fitted.listed * 100)}% of CEC candidates in listed tiers, up from the ${Math.round(assumedListed * 100)}% assumed before.`,
+            text: `${defaultPreset.label}, scaled until the model matches the post-change pools and CEC cutoffs: ${Math.round(fitted.listed * 100)}% of CEC candidates in listed tiers, against ${Math.round((1 - defaultPreset.shares.none) * 100)}% in the source.`,
           }),
         ),
       ),
@@ -427,57 +436,25 @@ function applicantAndProjection(hw: HighWage, bases: StockBase[], actual: Round 
   );
 
   update();
-  return [occupationLookup(hw), applicantPaper, projectionPaper, poolCheck(hw, before.after, last)];
+  return [applicantPaper, projectionPaper];
 }
 
-/* ── How the pool moved against the prediction ─────────────────────────────── */
+/* ── Track record: past projections against real draws ────────────────────── */
 
-const CHECK_BANDS = ['461-470', '471-480', '481-490', '491-500', '501-600'];
-
-function poolCheck(hw: HighWage, projectedBefore: number, last: StockBase): HTMLElement {
-  const recal = hw.stockflow.recalibration;
-  const central = recal.variants.find((v) => v.key === 'central') ?? recal.variants[0]!;
-  const defaultPreset = hw.presets.find((p) => p.key === recal.defaultPreset) ?? hw.presets[0]!;
-  const fitted = central.mixes[defaultPreset.key]!;
-  const cell = (v: number | null | undefined, cls = 'num') => el('td', { class: cls, text: v == null ? '—' : int(v) });
-  const headline = projectNow(hw, last.invitations).after;
-
-  const rows = CHECK_BANDS.map((b) =>
-    el(
+function trackRecord(track: TrackEntry[]): HTMLElement {
+  const rows = [...track].reverse().map((t) => {
+    const miss = t.actual - t.projected;
+    return el(
       'tr',
       {},
-      el('td', { class: 'strong', text: b }),
-      cell(recal.previous[b]),
-      cell(central.asAssumed[b]),
-      cell(central.predicted?.[b]),
-      cell(recal.observed[b], 'num strong'),
-    ),
-  );
-
-  const verdicts = recal.variants.map((v) => {
-    const kept = Object.values(v.mixes).filter((m) => !m.ruledOut);
-    const meta = v.ruledOut && !kept.length
-      ? `Ruled out: ${v.ruledOut}`
-      : `Kept: ${Math.round(Math.min(...kept.map((m) => m.listed)) * 100)}–${Math.round(Math.max(...kept.map((m) => m.listed)) * 100)}% listed`;
-    return el(
-      'li',
-      { class: 'verdict' },
-      el('span', { class: 'verdict__name', text: v.label }),
-      el('span', { class: `verdict__meta${kept.length ? ' hw-listed' : ''}`, text: meta }),
+      el('td', { class: 'strong', text: `No. ${t.number}` }),
+      el('td', { text: stampDate(t.date) }),
+      el('td', { class: 'num', text: int(t.invitations) }),
+      el('td', { class: 'num', text: t.low === t.high ? String(t.projected) : `${t.projected} (${t.low}–${t.high})` }),
+      el('td', { class: 'num strong', text: String(t.actual) }),
+      el('td', { class: 'num', text: miss === 0 ? '0' : `${miss > 0 ? '+' : ''}${miss}` }),
     );
   });
-
-  const prev = recal.previous['501-600'] ?? 0;
-  const seen = recal.observed['501-600'] ?? 0;
-  const expected = central.asAssumed['501-600'] ?? 0;
-  // How far the refitted model sits above the pool in the bands it isn't fitted to.
-  const misses = CHECK_BANDS.filter((b) => b !== '501-600').map((b) => {
-    const o = recal.observed[b];
-    const p = central.predicted?.[b];
-    return o && p ? Math.round(((p - o) / o) * 100) : 0;
-  });
-  const missLo = Math.min(...misses);
-  const missHi = Math.max(...misses);
 
   return el(
     'article',
@@ -486,54 +463,50 @@ function poolCheck(hw: HighWage, projectedBefore: number, last: StockBase): HTML
     el(
       'div',
       { class: 'paper__body' },
-      el('h2', { class: 'paper__title pixel', text: 'Did the Pool Move as Expected?' }),
-      el(
-        'p',
-        { class: 'paper__note' },
-        `The ${poolDate(recal.poolAsOf)} pool is the first since the change. With the shares this page assumed, the model expected 501–600 to grow from ${int(prev)} to about ${int(expected)}. It grew to ${int(seen)}: more CEC candidates are in listed occupations than IRCC's invitee data suggested. Matching it takes ${Math.round(fitted.listed * 100)}% of them in listed tiers, not ${Math.round((1 - defaultPreset.shares.none) * 100)}%. `,
-        el('strong', { text: `That moves the projected cutoff for ${int(last.invitations)} invitations from ${projectedBefore} to ${headline}.` }),
-      ),
+      el('h2', { class: 'paper__title pixel', text: 'Track Record' }),
+      el('p', {
+        class: 'paper__note',
+        text: track.length
+          ? 'Each CEC draw since the change, against the cutoff this page projected beforehand for that many invitations. The projection is the one that was live before the draw, from the pool snapshot shown; it is never recomputed afterwards.'
+          : 'No CEC draw has been held since the change yet. Each one will be listed here against the cutoff this page projected for it.',
+      }),
     ),
-    el(
-      'div',
-      { class: 'paper__body paper__body--flush' },
-      el(
-        'div',
-        { class: 'ledger__scroll' },
-        el(
-          'table',
-          { class: 'ledger' },
+    ...(track.length
+      ? [
           el(
-            'thead',
-            {},
+            'div',
+            { class: 'paper__body paper__body--flush' },
             el(
-              'tr',
-              {},
-              el('th', { text: 'CRS band' }),
-              el('th', { class: 'num', text: stampDate(new Date(`${recal.previousPoolAsOf} UTC`).toISOString().slice(0, 10)) }),
-              el('th', { class: 'num', text: 'Expected' }),
-              el('th', { class: 'num', text: 'Refitted' }),
-              el('th', { class: 'num', text: stampDate(recal.asOf) }),
+              'div',
+              { class: 'ledger__scroll' },
+              el(
+                'table',
+                { class: 'ledger' },
+                el(
+                  'thead',
+                  {},
+                  el(
+                    'tr',
+                    {},
+                    el('th', { text: 'Draw' }),
+                    el('th', { text: 'Date' }),
+                    el('th', { class: 'num', text: 'Invited' }),
+                    el('th', { class: 'num', text: 'Projected' }),
+                    el('th', { class: 'num', text: 'Actual' }),
+                    el('th', { class: 'num', text: 'Miss' }),
+                  ),
+                ),
+                el('tbody', {}, ...rows),
+              ),
             ),
           ),
-          el('tbody', {}, ...rows),
-        ),
-      ),
-    ),
-    el(
-      'div',
-      { class: 'paper__body' },
-      el('p', {
-        class: 'hw-hint',
-        text: `Whole pool, CEC and not. Only 501–600 is fitted. Below 500 the refitted model runs ${missLo}–${missHi}% high, largely because category draws such as the French-language draw on 27 October (5,000 invited from 407 up) take far more from those bands than the model’s average attrition allows.`,
-      }),
-      el('h3', { class: 'inspect__label hw-subhead hw-subhead--gap', text: 'Which fits survived' }),
-      el('ul', { class: 'verdicts' }, ...verdicts),
-      el('p', {
-        class: 'hw-hint',
-        text: `Each fit is refitted with every tier mix in the presets. One is ruled out if it can't reproduce the 501–600 band, needs over ${Math.round(recal.maxListed * 100)}% of CEC candidates in listed tiers (no source comes close), or misses 461–500 by more than half. The likely range spans the rest.`,
-      }),
-    ),
+          el(
+            'div',
+            { class: 'paper__body' },
+            el('p', { class: 'hw-hint', text: `Projected from the pool on ${track.map((t) => `${poolDate(t.poolAsOf)} (No. ${t.number})`).join(', ')}.` }),
+          ),
+        ]
+      : []),
   );
 }
 
@@ -612,10 +585,10 @@ function finePrint(hw: HighWage) {
         { class: 'hw-rules hw-rules--fine' },
         el('li', {}, el('strong', { text: 'This is an estimate, not advice.' }), ' Check your own points with IRCC before acting on it.'),
         el('li', {}, 'IRCC publishes the pool in bands and says nothing about how many of each band are CEC candidates, the only ones a CEC draw can invite. So the CEC pool is modelled instead: new CEC profiles arrive every day, each CEC draw takes everyone above its cutoff, profiles expire after 12 months, and a weekly attrition rate covers everything else (category draws, PNP nominations). Fitted to every CEC draw and pool snapshot from June 2025 to the change, it reproduces their cutoffs to within about 1.5 points.'),
-        el('li', {}, 'Each fit is then run past 3 November: everyone in a listed tier moves up by its bonus, and new profiles arrive already moved. The share in listed tiers is the unknown, so it is scaled until the model matches the 501–600 band in every pool snapshot since the change (and any CEC draw under the new rules). The fit is rerun as new snapshots arrive.'),
-        el('li', {}, 'The likely range spans the fits that survive that check, each with every preset’s mix between the three tiers.'),
-        el('li', {}, 'All of the jump in 501–600 is put down to the CEC bonus. Some of it may be candidates outside CEC who gained new job-offer points; if so, fewer CEC candidates are above 500 than modelled and the cutoff would come in lower.'),
-        el('li', {}, 'Tiers are assumed independent of score. The projection is for the pool as of its snapshot: profiles that arrive before the draw push the cutoff up (roughly 1–2 points a week), and category draws in between can pull it down.'),
+        el('li', {}, 'Each fit is then run past 3 November: everyone in a listed tier moves up by its bonus, and new profiles arrive already moved. The share in listed tiers is the unknown, so it is scaled until the model matches the 501–600 band in every pool snapshot since the change and the cutoff of every CEC draw under the new rules. The fit is rerun after each new snapshot or CEC draw, and the projection starts from the pool just after the latest CEC draw.'),
+        el('li', {}, `The likely range spans the fits that survive that check, each with every preset’s mix between the three tiers. A fit is ruled out if it misses the latest 501–600 band by more than ${Math.round((hw.stockflow.recalibration.maxBandMiss ?? 0.05) * 100)}%, needs over ${Math.round(hw.stockflow.recalibration.maxListed * 100)}% of CEC candidates in listed tiers, or misses 461–500 by more than half.`),
+        el('li', {}, 'The 501–600 band counts everyone, not just CEC. From 22 November to 6 December it grew by about 2,700 with no CEC draw, faster than any fit that also matches the 550 cutoff of 9 December allows. The fits that match the cutoff run about 6% under the band, so the tolerance was raised from 5% to 8% once a CEC cutoff was available: a cutoff measures CEC candidates directly, while the excess in the band is most likely candidates outside CEC with new job-offer points.'),
+        el('li', {}, 'Tiers are assumed independent of score. The projection is for a draw held straight after the latest CEC draw: profiles that arrive before the next one push the cutoff up (roughly 1–2 points a week), and category draws in between can pull it down.'),
         el('li', {}, '“Who is in which tier” sources. “CEC invitees”, the default, is IRCC’s open data on CEC invitees by occupation for 2026 so far, with NOC 2011 codes mapped to NOC 2021. “Top invited occupations” is the 15 most common occupations of all invited candidates in IRCC’s Express Entry Year-End Report 2024, about a third of invitations, assuming the rest look the same. The 2021 Census options use employment in TEER 0–3 occupations (Statistics Canada tables 98-10-0449, 98-10-0316, 98-10-0585). “CEC immigrants” describes people who landed in 2016–21 and puts noticeably more of them in listed occupations than recent CEC invitees. Temporary-resident shares are estimated from 4-digit occupation groups.'),
       ),
       el(

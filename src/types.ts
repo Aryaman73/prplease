@@ -153,18 +153,37 @@ export interface Recalibration {
   effective: string;
   /** ISO date of the latest post-change pool snapshot. */
   asOf: string;
+  /** ISO date `stock` describes: the latest snapshot or post-change CEC draw, after that draw. */
+  stockDate?: string;
   poolAsOf: string;
   previousPoolAsOf: string;
   maxListed: number;
+  /** Largest miss of the latest 501-600 band a surviving fit may have. */
+  maxBandMiss?: number;
   defaultPreset: string;
   observed: Record<string, number | null>;
   previous: Record<string, number | null>;
   from: number;
   variants: RecalibratedVariant[];
-  /** CEC candidates per CRS point at the snapshot, keyed "variant|preset", surviving fits only. */
+  /** CEC candidates per CRS point on `stockDate`, keyed "variant|preset", surviving fits only. */
   stock: Record<string, number[]>;
   /** The central fit with the default preset, by tier. */
   byTier: Record<WageTier | 'none', number[]>;
+  /** The central fit with the default preset at the snapshot itself, before any later CEC draw. */
+  snapshotStock?: number[];
+}
+
+/** A post-change CEC draw against the cutoff this site projected for it beforehand. */
+export interface TrackEntry {
+  number: string;
+  date: string;
+  invitations: number;
+  actual: number;
+  projected: number;
+  low: number;
+  high: number;
+  /** IRCC's form, "November 22, 2026": the pool snapshot the projection came from. */
+  poolAsOf: string;
 }
 
 export interface HighWage {
@@ -189,6 +208,8 @@ export interface HighWage {
     bases: StockBase[];
     recalibration: Recalibration;
   };
+  /** Oldest first. */
+  track?: TrackEntry[];
 }
 
 /** Shape of public/data/admissions.json, written by scripts/admissions.mjs. */

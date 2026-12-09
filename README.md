@@ -67,7 +67,7 @@ Total shipped weight is ~12.5 KB of JS and ~4.1 KB of CSS, gzipped.
 | `#/` | Bulletin — the latest round and the latest CEC round, plus the score check |
 | `#/log` | Entry Log — CRS cut-off over time, and the ledger of every round |
 | `#/pool` | The Pool — CRS composition of the pool over time |
-| `#/high-wage` | High Wage — the November 2026 high-wage occupation points, a score check, and a projection of the next CEC cut-off |
+| `#/next-cec` | Next CEC Draw — a score check against the projected next CEC cut-off, the projections' track record, and the November 2026 high-wage occupation points behind them (`#/high-wage` still works) |
 | `#/admissions` | Admissions — permanent residents actually admitted each year, against the levels plan targets |
 | `#/file` | Your File — queue position from IRCC data, and a personal milestone tracker |
 | `#/rulebook` | Rulebook — the glossary |
@@ -132,34 +132,34 @@ identical rows; keyed by measurement date it shows the 63 observations that actu
 exist. The sub-bands are also excluded here: `451-500` and `401-450` each contain
 five sub-bands that sum to them, and stacking both would double-count the pool.
 
-### High Wage (`#/high-wage`)
+### Next CEC Draw (`#/next-cec`, was `#/high-wage`)
 
-Explains the high-wage occupation points that take effect on 3 November 2026 and
-estimates what they do to the next CEC cut-off. IRCC's Labour Market Integration factor pays the
-higher of (work-length points + high-wage bonus) and a job offer. The work-length
-points are already in today's CRS, and for anyone with a year of Canadian experience
-an offer in their own tier never wins, so for CEC applicants the new score is simply
-CRS today + bonus. The score check therefore asks only for the score and a tier, with
-a separate NOC lookup to find the tier; job offers are left out of the projection
-for the same reason. The occupation list and the
-tier-share presets come from `public/data/highwage.json`, which
-`research/high-wage/build_site_data.py` writes. That folder also holds the Census
-pulls and IRCC invitee data behind the presets, and `stockflow.py`, the CEC stock
-model the projection starts from.
+Projects the next CEC cut-off under the high-wage occupation points that took effect on
+3 November 2026, checks a score against it, and keeps a record of each projection
+against the real draw. IRCC's Labour Market Integration factor pays the higher of
+(work-length points + high-wage bonus) and a job offer; for anyone with a year of
+Canadian experience an offer in their own tier never wins, so job offers are left out.
+Since the change IRCC shows the bonus in every profile's score, so the score check
+asks only for that score. The occupation list, presets, model stock and track record
+come from `public/data/highwage.json`, which `research/high-wage/build_site_data.py`
+writes.
 
 **The projection starts from a modelled CEC pool, not IRCC's bands.** The bands
 don't say how many candidates are CEC-eligible, and spreading them evenly misses
 how CEC candidates pile up just below a cut-off that drains everything above it
 every two weeks. `stockflow.py` simulates daily CEC inflow, draws, expiry and
-attrition, fitted to every CEC cut-off and pool snapshot since June 2025 (cut-off
-RMSE about 1.5 points), and exports the CEC stock at each pre-change round in six
-variants. The site moves each variant by the point or so it misses that round's
-real cut-off, shifts it by the tier bonuses, and shows the central result with the
-range across variants and listed shares ×0.8 to ×1.2.
+attrition, fitted to every CEC cut-off and pool snapshot from June 2025 to the change
+(cut-off RMSE about 1.5 points), in six variants. Stage 2 runs each past 3 November with
+the bonus applied, scales the share of CEC candidates in listed tiers until it matches
+every post-change 501–600 band and CEC cut-off, rules out fits that can't, and exports
+the pool just after the latest snapshot or CEC draw. The site finds where a draw lands
+in it: the central fit is the headline, the surviving fits the likely range.
 
-The fit stops at the last CEC draw before the rule took effect. Later snapshots
-already include the bonus, so projecting from them would count it twice. Once a CEC round has been held under the new rules, its real cut-off is shown
-next to the projection instead of replacing it, so the estimate can be checked.
+**Track record.** `build_site_data.py` reads the previous `highwage.json` before
+overwriting it, scores any CEC draw held since that file's stock date against the
+stock it held, at the draw's real size, and carries the list forward, so later
+refits never rewrite what the page said beforehand. After each CEC draw or pool
+snapshot, rerun `stockflow.py` then `build_site_data.py` (the daily sync doesn't).
 
 The two-series chart pairs the accent with an ochre validated beside it:
 

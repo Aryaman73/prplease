@@ -110,9 +110,14 @@ function paint(container: HTMLElement, { today, shifted, before, after, labels }
     x1: MARGIN.left, x2: MARGIN.left + plotW, y1: MARGIN.top + plotH, y2: MARGIN.top + plotH, class: 'chart__axis',
   }));
 
-  // "before" reads leftward from its line and "after" rightward from its own, so
+  // Each label reads away from the other line, whichever way the cutoff moved, so
   // two cutoffs a few points apart never print on top of each other.
-  for (const [score, label, side] of [[before, labels ? `last ${before}` : `today ${before}`, 'end'], [after, labels ? `next ${after}` : `after ${after}`, 'start']] as const) {
+  const up = after >= before;
+  const cutoffs: [number, string, 'start' | 'end'][] = [
+    [before, labels ? `last ${before}` : `today ${before}`, up ? 'end' : 'start'],
+    [after, labels ? `next ${after}` : `after ${after}`, up ? 'start' : 'end'],
+  ];
+  for (const [score, label, side] of cutoffs) {
     if (score < LO || score > HI) continue;
     const x = xOf(score);
     svg.append(svgEl('line', { x1: x, x2: x, y1: MARGIN.top - 6, y2: MARGIN.top + plotH, class: 'shift-cutoff' }));

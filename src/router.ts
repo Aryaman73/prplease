@@ -25,14 +25,18 @@ export const ROUTES: Route[] = [
   { key: 'bulletin', hash: '#/', label: 'Bulletin', group: 'draws' },
   { key: 'log', hash: '#/log', label: 'Entry Log', group: 'draws' },
   { key: 'pool', hash: '#/pool', label: 'The Pool', group: 'draws' },
-  { key: 'highwage', hash: '#/high-wage', label: 'High Wage', group: 'draws' },
+  { key: 'highwage', hash: '#/next-cec', label: 'Next CEC Draw', group: 'draws' },
   { key: 'admissions', hash: '#/admissions', label: 'Admissions', group: 'admissions' },
   { key: 'case', hash: '#/file', label: 'Your File', group: 'case' },
   { key: 'rulebook', hash: '#/rulebook', label: 'Rulebook', group: 'rulebook' },
 ];
 
+/** Old hashes that still land on their view, so shared links keep working. */
+const ALIASES: Record<string, string> = { '#/high-wage': '#/next-cec' };
+
 export function currentRoute(): Route {
-  const hash = location.hash || '#/';
+  const raw = location.hash || '#/';
+  const hash = ALIASES[raw] ?? raw;
   return ROUTES.find((r) => r.hash === hash) ?? ROUTES[0]!;
 }
 
