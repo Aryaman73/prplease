@@ -1,0 +1,58 @@
+{
+  "capturedOn": "2026-12-10",
+  "streams": [
+    {
+      "current": {
+        "days": 183,
+        "known": true,
+        "raw": "About 6 months"
+      },
+      "key": "cec",
+      "totalWaiting": {
+        "count": 44000,
+        "known": true,
+        "raw": "About 44,000 people waiting"
+      }
+    },
+    {
+      "current": {
+        "days": 274,
+        "known": true,
+        "raw": "About 9 months"
+      },
+      "key": "fsw",
+      "totalWaiting": {
+        "count": 53900,
+        "known": true,
+        "raw": "About 53,900 people waiting"
+      }
+    },
+    {
+      "current": {
+        "days": 213,
+        "known": true,
+        "raw": "About 7 months"
+      },
+      "key": "pnp-ee",
+      "totalWaiting": {
+        "count": 14300,
+        "known": true,
+        "raw": "About 14,300 people waiting"
+      }
+    },
+    {
+      "current": {
+        "days": 396,
+        "known": true,
+        "raw": "About 13 months"
+      },
+      "key": "pnp-base",
+      "totalWaiting": {
+        "count": 88800,
+        "known": true,
+        "raw": "About 88,800 people waiting"
+      }
+    }
+  ],
+  "upstreamUpdated": "December 7, 2026"
+}
