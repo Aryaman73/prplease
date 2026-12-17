@@ -120,7 +120,7 @@
       "label": "Education occupations"
     },
     {
-      "count": 39,
+      "count": 40,
       "key": "french",
       "label": "French language proficiency"
     },
@@ -181,6 +181,42 @@
     }
   ],
   "rounds": [
+    {
+      "category": "french",
+      "categoryLabel": "French language proficiency",
+      "crsCutoff": 424,
+      "date": "2026-12-16",
+      "invitations": 3000,
+      "name": "French-Language proficiency 2026-Version 2",
+      "number": "460",
+      "pool": {
+        "bands": {
+          "0-300": 7042,
+          "301-350": 16253,
+          "351-400": 45479,
+          "401-410": 9977,
+          "401-450": 53775,
+          "411-420": 10100,
+          "421-430": 10415,
+          "431-440": 11422,
+          "441-450": 11861,
+          "451-460": 13022,
+          "451-500": 66908,
+          "461-470": 14353,
+          "471-480": 15459,
+          "481-490": 12741,
+          "491-500": 11333,
+          "501-600": 44212,
+          "601-1200": 589
+        },
+        "total": 234258
+      },
+      "poolAsOf": "December 13, 2026",
+      "publishedAt": "2026-12-16T11:26:29.000Z",
+      "tieBreak": "2026-11-30T16:33:44.000Z",
+      "tieBreakRaw": "November 30, 2026 at 16:33:44 UTC",
+      "version": 2
+    },
     {
       "category": "military",
       "categoryLabel": "Skilled military recruits",
